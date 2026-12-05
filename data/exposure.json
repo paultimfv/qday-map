@@ -1,0 +1,20 @@
+{
+  "btc": [
+    {"who":"Project Eleven (Risq List)","date":"2026-12-03","btc":7222275,"pct":35.9,"reuse":5290032,"type":1932242,"method":"Weekly UTXO scan; counts outputs whose public key is on-chain (by type or by reuse)","sources":["risq-btc","risq-method"],"latest":true},
+    {"who":"ForkLog citing Glassnode","date":"2026-10-09","btc":6260000,"pct":31.2,"method":"Glassnode co-founder figure, as reported","sources":["forklog-glassnode"]},
+    {"who":"Glassnode research","date":"2026-05-20","btc":6040000,"pct":30.2,"reuse":4120000,"type":1920000,"method":"Structural 1.92M (9.6%) plus operational 4.12M (20.6%)","sources":["glassnode"]},
+    {"who":"Presidio Bitcoin","date":"2025-06","btc":6500000,"pct":33,"reuse":4500000,"method":"June 2025 analysis; more than two thirds from address reuse","sources":["presidio"]},
+    {"who":"Avichal Garg","date":"2026-12-03","btc":null,"pct":25,"method":"\"25%+\", method not stated","sources":["garg"],"lowerBound":true}
+  ],
+  "eth": {"who":"Project Eleven (Risq List)","date":"2026-12-04","eth":88974973,"pct":27.23,"sources":["risq-eth"]},
+  "topBtc": [
+    {"label":"Binance cold wallet (34xp4v…)","btc":248597.593},
+    {"label":"Binance cold wallet (3M219K…)","btc":164878.396},
+    {"label":"Bitfinex cold wallet (bc1qgdjq…)","btc":157010.083}
+  ],
+  "facts": [
+    {"text":"Satoshi's roughly 1.1M BTC sits in about 22,000 separate 50 BTC outputs, so cracking one key a day would take about 60 years.","sources":["dario"]},
+    {"text":"With about a quarter of block space set aside, about 90% of BTC by value could move in about 4 days and 98% in about 3 weeks.","sources":["presidio"]},
+    {"text":"Coinbase says most of the BTC it holds for customers sits on addresses that have never shown their public key.","sources":["armstrong"]}
+  ]
+}

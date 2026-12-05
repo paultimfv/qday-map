@@ -1,0 +1,15 @@
+{
+  "named": [
+    {"who":"Google Quantum AI","claim":"10% chance of Q-Day by 2032","from":2032,"to":2032,"kind":"probability","date":"2026-03-31","sources":["google-2032"]},
+    {"who":"Project Eleven","claim":"Worst case 2029","from":2029,"to":2029,"kind":"worst-case","date":"2026-04","sources":["p11-worstcase"]},
+    {"who":"Ethereum Foundation researchers","claim":"A capable quantum computer is 8 to 12 years away","from":2034,"to":2038,"kind":"range","date":"2026","sources":["ef-8to12"]},
+    {"who":"Pantera (Cosmo Jiang)","claim":"Could arrive as soon as the 2030s","from":2030,"to":2039,"kind":"range","date":"2026-12-03","sources":["pantera"]},
+    {"who":"Presidio Bitcoin (citing surveys)","claim":"Most experts give 50% odds for 2030 to 2035","from":2030,"to":2035,"kind":"range","date":"2026-12-03","sources":["presidio"]},
+    {"who":"Justin Drake (AI threat, not quantum)","claim":"Migration window measured in months","from":2027,"to":2027,"kind":"ai","date":"2026-12-03","sources":["drake"]},
+    {"who":"Muneeb Ali (AI threat, not quantum)","claim":"Zero-day possible six or more months out","from":2027,"to":2027,"kind":"ai","date":"2026-12-03","sources":["muneeb"]}
+  ],
+  "survey": {
+    "who":"Global Risk Institute expert survey (26 experts)","year":2025,"sources":["gri-2025"],
+    "rows":[{"horizon":"Within 10 years","low":28,"high":49},{"horizon":"Within 15 years","low":51,"high":70}]
+  }
+}

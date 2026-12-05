@@ -1,0 +1,132 @@
+[
+ {
+  "scheme": "Schnorr (BIP-340)",
+  "family": "Elliptic curve",
+  "sig": 64,
+  "pk": 32,
+  "pq": false,
+  "usedBy": [
+   "bitcoin"
+  ],
+  "sources": [
+   "bip340"
+  ]
+ },
+ {
+  "scheme": "Ed25519",
+  "family": "Elliptic curve",
+  "sig": 64,
+  "pk": 32,
+  "pq": false,
+  "usedBy": [
+   "solana",
+   "near",
+   "algorand"
+  ],
+  "sources": [
+   "rfc8032"
+  ]
+ },
+ {
+  "scheme": "ECDSA (DER)",
+  "family": "Elliptic curve",
+  "sig": 72,
+  "pk": 33,
+  "pq": false,
+  "usedBy": [
+   "bitcoin",
+   "ethereum"
+  ],
+  "note": "About 71 to 72 bytes",
+  "sources": [
+   "ecdsa-wiki"
+  ]
+ },
+ {
+  "scheme": "Falcon-512 (FN-DSA)",
+  "family": "Lattice",
+  "sig": 666,
+  "pk": 897,
+  "pq": true,
+  "usedBy": [
+   "solana"
+  ],
+  "sources": [
+   "falcon-spec",
+   "solana-pq"
+  ]
+ },
+ {
+  "scheme": "ML-DSA-44",
+  "family": "Lattice",
+  "sig": 2420,
+  "pk": 1312,
+  "pq": true,
+  "usedBy": [
+   "solana",
+   "bnb-chain"
+  ],
+  "sources": [
+   "fips204",
+   "solana-pq"
+  ]
+ },
+ {
+  "scheme": "ML-DSA-65",
+  "family": "Lattice",
+  "sig": 3309,
+  "pk": 1952,
+  "pq": true,
+  "usedBy": [
+   "near",
+   "sui",
+   "polygon",
+   "cosmos-sdk"
+  ],
+  "sources": [
+   "fips204"
+  ]
+ },
+ {
+  "scheme": "Bonsai (Zcash proposal)",
+  "family": "Hash-based",
+  "sig": 7812,
+  "pk": null,
+  "pq": true,
+  "usedBy": [
+   "zcash"
+  ],
+  "sources": [
+   "zcash-bonsai"
+  ]
+ },
+ {
+  "scheme": "SLH-DSA-SHA2-128s",
+  "family": "Hash-based",
+  "sig": 7856,
+  "pk": 32,
+  "pq": true,
+  "usedBy": [
+   "arc",
+   "polygon",
+   "solana",
+   "sui",
+   "bnb-chain"
+  ],
+  "sources": [
+   "fips205",
+   "solana-pq"
+  ]
+ },
+ {
+  "scheme": "SLH-DSA-SHA2-128f",
+  "family": "Hash-based",
+  "sig": 17088,
+  "pk": 32,
+  "pq": true,
+  "usedBy": [],
+  "sources": [
+   "fips205"
+  ]
+ }
+]

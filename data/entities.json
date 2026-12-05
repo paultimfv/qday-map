@@ -1,0 +1,814 @@
+[
+ {
+  "slug": "bitcoin",
+  "name": "Bitcoin",
+  "ticker": "BTC",
+  "coingecko": "bitcoin",
+  "category": "L1",
+  "website": "https://bitcoin.org",
+  "stage": 3,
+  "stageNote": "BIP-360 merged as a draft; nine developers plan a full proposal set by end of January 2027. Nothing activated.",
+  "schemes": [
+   "ECDSA (secp256k1)",
+   "Schnorr (secp256k1)"
+  ],
+  "exposure": "P2PK, bare multisig and Taproot outputs show the public key on receipt; every other type shows it once an address is spent from. Project Eleven counts 7.22M BTC in addresses with a visible key.",
+  "pqApproach": [
+   "Hash-based (SHRINCS / SHRIMPS) leading",
+   "New output type (BIP-360 P2MR)"
+  ],
+  "migration": "Undecided",
+  "migrationNote": "Opt-in new output types are likely. BIP-361 would freeze unmigrated coins; Galaxy calls consensus on that unlikely.",
+  "difficulty": "Very hard",
+  "difficultyNote": "Soft fork needs broad agreement from users, miners and node operators. No central team.",
+  "people": [
+   "Matt Corallo",
+   "Antoine Poinsot",
+   "Pieter Wuille",
+   "Jonas Nick",
+   "Tim Ruffing",
+   "Jameson Lopp"
+  ],
+  "targets": [
+   {
+    "label": "Developer proposal set drafted",
+    "date": "2027-01-31",
+    "sources": [
+     "corallo"
+    ]
+   }
+  ],
+  "sources": [
+   "corallo",
+   "bip360",
+   "bip361",
+   "presidio",
+   "risq-btc",
+   "glassnode",
+   "galaxy-thorn"
+  ]
+ },
+ {
+  "slug": "ethereum",
+  "name": "Ethereum",
+  "ticker": "ETH",
+  "coingecko": "ethereum",
+  "category": "L1",
+  "website": "https://pq.ethereum.org",
+  "stage": 4,
+  "stageNote": "Fork-by-fork roadmap published; a post-quantum consensus devnet is running. EIP-8141 and EIP-8530 are drafts.",
+  "schemes": [
+   "ECDSA (secp256k1) for accounts",
+   "BLS12-381 for validators"
+  ],
+  "exposure": "Any account that has sent a transaction has shown its public key. Project Eleven counts 88.97M ETH (27.23%) at risk.",
+  "pqApproach": [
+   "Hash-based: leanXMSS for validators",
+   "leanSPHINCS wallets via EIP-8141"
+  ],
+  "migration": "Opt-in (accounts), forced (validators)",
+  "migrationNote": "EIP-8141 lets accounts switch schemes in place. Under EIP-8530, validators that don't register post-quantum keys are exited at the fork.",
+  "difficulty": "Hard",
+  "difficultyNote": "Needs several hard forks, but the Foundation and client teams have a public roadmap.",
+  "people": [
+   "Justin Drake",
+   "Vitalik Buterin",
+   "Kev Wedderburn"
+  ],
+  "targets": [
+   {
+    "label": "Target set at Devcon",
+    "date": "2028-12",
+    "sources": [
+     "ef-pqai0"
+    ]
+   },
+   {
+    "label": "EF internal deadline",
+    "date": "2029",
+    "sources": [
+     "ef-pqai0"
+    ]
+   }
+  ],
+  "sources": [
+   "pq-eth",
+   "ef-pqai0",
+   "eip8141",
+   "eip8530",
+   "risq-eth",
+   "drake"
+  ]
+ },
+ {
+  "slug": "solana",
+  "name": "Solana",
+  "ticker": "SOL",
+  "coingecko": "solana",
+  "category": "L1",
+  "website": "https://solana.com",
+  "stage": 4,
+  "stageNote": "Post-quantum signatures running on a private test cluster since October 2026. No merged SIMD or feature gate yet.",
+  "schemes": [
+   "Ed25519",
+   "BLS12-381 (Alpenglow votes)"
+  ],
+  "exposure": "A Solana address is the Ed25519 public key itself, so every account shows its key.",
+  "pqApproach": [
+   "PQ key registry: Falcon-512, ML-DSA-44, SLH-DSA-128s",
+   "Hash-based Ax for consensus (Quantumglow)"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Users register backup post-quantum keys and keep the same address; the network switches only if a scheme breaks.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Two client teams (Anza, Firedancer) and validator adoption of feature gates.",
+  "people": [
+   "Sam Kim (Anza)"
+  ],
+  "targets": [
+   {
+    "label": "Post-quantum asset security on mainnet",
+    "date": "2027-03-31",
+    "sources": [
+     "solana-pq",
+     "anza-pq",
+     "theblock-chains"
+    ]
+   },
+   {
+    "label": "Post-quantum consensus on mainnet",
+    "date": "2027-12",
+    "sources": [
+     "solana-pq",
+     "theblock-chains"
+    ]
+   }
+  ],
+  "sources": [
+   "solana-pq",
+   "anza-pq",
+   "pantera",
+   "theblock-chains"
+  ]
+ },
+ {
+  "slug": "zcash",
+  "name": "Zcash",
+  "ticker": "ZEC",
+  "coingecko": "zcash",
+  "category": "L1",
+  "website": "https://z.cash",
+  "stage": 3,
+  "stageNote": "Quantum recoverability for new notes is live (NU6.3). Post-quantum signatures for transparent funds are draft proposals.",
+  "schemes": [
+   "ECDSA (transparent)",
+   "RedPallas / RedJubjub (shielded)"
+  ],
+  "exposure": "Transparent addresses carry Bitcoin-style exposure. Funds left in Sprout, Sapling or Orchard become inaccessible once those protocols are disabled.",
+  "pqApproach": [
+   "Bonsai (SPHINCS variant, 7,812-byte signatures)",
+   "SLH-DSA fallback"
+  ],
+  "migration": "Freeze with recovery",
+  "migrationNote": "Amber (draft ZIP 2007) disables ECDSA spends and lets owners recover by proof of ownership.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Network upgrades are coordinated through the ZIP process.",
+  "people": [
+   "Daira-Emma Hopwood",
+   "Jack Grigg"
+  ],
+  "targets": [],
+  "sources": [
+   "zcash-nu63",
+   "zip2005",
+   "zcash-amber",
+   "zcash-bonsai"
+  ]
+ },
+ {
+  "slug": "near",
+  "name": "NEAR",
+  "ticker": "NEAR",
+  "coingecko": "near",
+  "category": "L1",
+  "website": "https://near.org",
+  "stage": 5,
+  "stageNote": "ML-DSA-65 account keys live on mainnet since July 20, 2026. Validator signatures are still Ed25519.",
+  "schemes": [
+   "Ed25519",
+   "ML-DSA-65 (optional)"
+  ],
+  "exposure": "Ed25519 accounts that have not added an ML-DSA key stay exposed.",
+  "pqApproach": [
+   "ML-DSA-65 (NEP-645)"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Accounts add an ML-DSA access key.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Protocol upgrades ship through nearcore releases.",
+  "people": [
+   "Anton Astafiev (Near One)"
+  ],
+  "targets": [
+   {
+    "label": "Post-quantum consensus ready",
+    "date": "2027-12",
+    "sources": [
+     "near-roadmap"
+    ]
+   }
+  ],
+  "sources": [
+   "near-roadmap"
+  ]
+ },
+ {
+  "slug": "algorand",
+  "name": "Algorand",
+  "ticker": "ALGO",
+  "coingecko": "algorand",
+  "category": "L1",
+  "website": "https://algorand.co",
+  "stage": 5,
+  "stageNote": "Falcon-1024 accounts live since v5.0.0 (August 2026); Falcon-signed state proofs since 2022.",
+  "schemes": [
+   "Ed25519",
+   "Falcon-1024 (optional)"
+  ],
+  "exposure": "Ed25519 accounts that have not moved stay exposed. Other parts of the protocol are still migrating.",
+  "pqApproach": [
+   "Falcon-1024"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Users move to Falcon accounts.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Upgrades ship by consensus vote.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "algorand-v5"
+  ]
+ },
+ {
+  "slug": "sui",
+  "name": "Sui",
+  "ticker": "SUI",
+  "coingecko": "sui",
+  "category": "L1",
+  "website": "https://sui.io",
+  "stage": 4,
+  "stageNote": "ML-DSA-65 native accounts live on testnet.",
+  "schemes": [
+   "Ed25519",
+   "secp256k1",
+   "secp256r1"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA-65 accounts",
+   "SLH-DSA-SHA2-128s vaults in Move"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Address aliases let users rotate keys without moving funds.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Protocol upgrades through validator-adopted releases.",
+  "people": [],
+  "targets": [
+   {
+    "label": "Mainnet account authentication",
+    "date": "2027-Q1",
+    "sources": [
+     "sui-pq"
+    ]
+   },
+   {
+    "label": "SLH-DSA vaults",
+    "date": "2027-H1",
+    "sources": [
+     "sui-pq"
+    ]
+   }
+  ],
+  "sources": [
+   "sui-pq"
+  ]
+ },
+ {
+  "slug": "xrp-ledger",
+  "name": "XRP Ledger",
+  "ticker": "XRP",
+  "coingecko": "ripple",
+  "category": "L1",
+  "website": "https://xrpl.org",
+  "stage": 4,
+  "stageNote": "Hybrid post-quantum signing tested on Devnet, with validator-level testing and a custody wallet prototype.",
+  "schemes": [
+   "secp256k1",
+   "Ed25519"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA and SLH-DSA under test",
+   "Hybrid signing"
+  ],
+  "migration": "Undecided",
+  "migrationNote": "Amendments need 80% of trusted validators for two weeks.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Validator amendment process.",
+  "people": [
+   "Ayo Akinyele (Ripple)",
+   "Brad Garlinghouse"
+  ],
+  "targets": [
+   {
+    "label": "Full readiness (moved from 2028)",
+    "date": "2027",
+    "sources": [
+     "coindesk-xrp",
+     "ripple-pq"
+    ]
+   }
+  ],
+  "sources": [
+   "ripple-pq",
+   "coindesk-xrp"
+  ]
+ },
+ {
+  "slug": "cardano",
+  "name": "Cardano",
+  "ticker": "ADA",
+  "coingecko": "cardano",
+  "category": "L1",
+  "website": "https://cardano.org",
+  "stage": 2,
+  "stageNote": "Research program (Cardano Vision 2026). No scheme or date chosen.",
+  "schemes": [
+   "Ed25519",
+   "VRF",
+   "KES"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Undecided",
+  "migrationNote": "",
+  "difficulty": "Hard",
+  "difficultyNote": "On-chain governance vote and hard fork.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "iog-vision"
+  ]
+ },
+ {
+  "slug": "qrl",
+  "name": "QRL",
+  "ticker": "QRL",
+  "coingecko": "quantum-resistant-ledger",
+  "category": "L1",
+  "website": "https://www.theqrl.org",
+  "stage": 5,
+  "stageNote": "Built on hash-based XMSS signatures since launch. QRL 2.0 (ML-DSA-87) is on testnet with no mainnet date.",
+  "schemes": [
+   "XMSS"
+  ],
+  "exposure": "None from elliptic curves; signatures are hash-based.",
+  "pqApproach": [
+   "XMSS",
+   "ML-DSA-87 (QRL 2.0)"
+  ],
+  "migration": "Not needed",
+  "migrationNote": "",
+  "difficulty": "Low",
+  "difficultyNote": "Already post-quantum.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "qrl-weekly"
+  ]
+ },
+ {
+  "slug": "ton",
+  "name": "TON",
+  "ticker": "TON",
+  "coingecko": "the-open-network",
+  "category": "L1",
+  "website": "https://ton.org",
+  "stage": 2,
+  "stageNote": "Evaluating existing post-quantum algorithms; no action required from users yet.",
+  "schemes": [
+   "Ed25519"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Undecided",
+  "migrationNote": "Wallets are smart contracts and can be upgraded by validator vote.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Validator vote.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "ton-core"
+  ]
+ },
+ {
+  "slug": "bnb-chain",
+  "name": "BNB Chain",
+  "ticker": "BNB",
+  "coingecko": "binancecoin",
+  "category": "L1",
+  "website": "https://www.bnbchain.org",
+  "stage": 3,
+  "stageNote": "BEP-713 proposal: ML-DSA-44 and SLH-DSA-SHA2-128s precompiles, phase 0 testnet targeted for January 2027.",
+  "schemes": [
+   "ECDSA (secp256k1)",
+   "BLS"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA-44",
+   "SLH-DSA-SHA2-128s"
+  ],
+  "migration": "Undecided",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "Small validator set.",
+  "people": [],
+  "targets": [
+   {
+    "label": "Phase 0 testnet",
+    "date": "2027-01",
+    "sources": [
+     "theblock-chains"
+    ]
+   }
+  ],
+  "sources": [
+   "theblock-chains"
+  ]
+ },
+ {
+  "slug": "polygon",
+  "name": "Polygon",
+  "ticker": "POL",
+  "coingecko": "polygon-ecosystem-token",
+  "category": "L1",
+  "website": "https://polygon.technology",
+  "stage": 4,
+  "stageNote": "Native post-quantum signature verification live on devnet (December 3). Amoy testnet next, then mainnet.",
+  "schemes": [
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "Inherits Ethereum's account model: accounts that have sent a transaction show their key.",
+  "pqApproach": [
+   "ML-DSA-65 precompile",
+   "SLH-DSA-SHA2-128s precompile"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "ERC-4337 and EIP-7702 smart accounts can use the new verifiers.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Hard fork coordinated by Polygon Labs.",
+  "people": [],
+  "targets": [
+   {
+    "label": "Dated roadmap per product",
+    "date": "2027-Q1",
+    "sources": [
+     "polygon"
+    ]
+   }
+  ],
+  "sources": [
+   "polygon",
+   "theblock-chains"
+  ]
+ },
+ {
+  "slug": "starknet",
+  "name": "Starknet",
+  "ticker": "STRK",
+  "coingecko": "starknet",
+  "category": "L2",
+  "website": "https://www.starknet.io",
+  "stage": 3,
+  "stageNote": "Announced Starknet L1, a new hash-based chain: testnet in 45 days, mainnet Q1 2027, subject to a STRK holder vote.",
+  "schemes": [
+   "STARK-friendly ECDSA (accounts)",
+   "STARK proofs (hash-based)"
+  ],
+  "exposure": "STARK proofs are hash-based. Remaining elliptic-curve links include the Ethereum bridge and KZG commitments.",
+  "pqApproach": [
+   "Hash-based signatures",
+   "STARK proofs"
+  ],
+  "migration": "New chain",
+  "migrationNote": "STRK becomes the first asset on a new quantum-resistant base layer.",
+  "difficulty": "Moderate",
+  "difficultyNote": "New chain avoids in-place upgrade coordination.",
+  "people": [
+   "Eli Ben-Sasson"
+  ],
+  "targets": [
+   {
+    "label": "Starknet L1 testnet",
+    "date": "2027-01-17",
+    "sources": [
+     "starknet-l1"
+    ]
+   },
+   {
+    "label": "Starknet L1 mainnet",
+    "date": "2027-Q1",
+    "sources": [
+     "starknet-l1"
+    ]
+   }
+  ],
+  "sources": [
+   "starknet-l1",
+   "starknet-qcr"
+  ]
+ },
+ {
+  "slug": "stacks",
+  "name": "Stacks",
+  "ticker": "STX",
+  "coingecko": "blockstack",
+  "category": "L2",
+  "website": "https://www.stacks.co",
+  "stage": 2,
+  "stageNote": "Founder targets an April 2027 post-quantum upgrade; no scheme published.",
+  "schemes": [
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Undecided",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "",
+  "people": [
+   "Muneeb Ali"
+  ],
+  "targets": [
+   {
+    "label": "Post-quantum upgrade (claimed)",
+    "date": "2027-04",
+    "sources": [
+     "muneeb"
+    ]
+   }
+  ],
+  "sources": [
+   "muneeb"
+  ]
+ },
+ {
+  "slug": "arc",
+  "name": "Arc (Circle)",
+  "ticker": null,
+  "coingecko": null,
+  "category": "L1",
+  "website": "https://arc.network",
+  "stage": 5,
+  "stageNote": "Mainnet verifies SLH-DSA-SHA2-128s signatures for apps that opt in. Account and validator signatures unchanged.",
+  "schemes": [
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "SLH-DSA-SHA2-128s (app-level)"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "",
+  "difficulty": "Low",
+  "difficultyNote": "Single operator.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "arc",
+   "circle"
+  ]
+ },
+ {
+  "slug": "circle",
+  "name": "Circle (USDC)",
+  "ticker": "USDC",
+  "coingecko": "usd-coin",
+  "category": "Stablecoin",
+  "website": "https://www.circle.com",
+  "stage": 2,
+  "stageNote": "Post-quantum program covers USDC and CCTP, working chain by chain. Roadmap first published May 2026; details pending.",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "USDC inherits the readiness of every chain it is issued on.",
+  "pqApproach": [],
+  "migration": "Per chain",
+  "migrationNote": "",
+  "difficulty": "Hard",
+  "difficultyNote": "Depends on many chains upgrading.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "circle",
+   "circle-roadmap"
+  ]
+ },
+ {
+  "slug": "espresso",
+  "name": "Espresso",
+  "ticker": null,
+  "coingecko": null,
+  "category": "Infrastructure",
+  "website": "https://espressosys.com",
+  "stage": 3,
+  "stageNote": "Hash-based consensus planned for Q1 2027. Its PQSB tool made quantum-safe Bitcoin spends on mainnet (blocks 978,456 and 978,560).",
+  "schemes": [
+   "BLS (consensus)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "Hash-based consensus signatures",
+   "PQSB for Bitcoin (unaudited)"
+  ],
+  "migration": "Planned upgrade",
+  "migrationNote": "",
+  "difficulty": "Low",
+  "difficultyNote": "",
+  "people": [
+   "Ben Fisch",
+   "Benedikt Bünz"
+  ],
+  "targets": [
+   {
+    "label": "Post-quantum consensus",
+    "date": "2027-Q1",
+    "sources": [
+     "fisch",
+     "espresso-pqsb"
+    ]
+   }
+  ],
+  "sources": [
+   "espresso-pqsb",
+   "fisch"
+  ]
+ },
+ {
+  "slug": "cosmos-sdk",
+  "name": "Cosmos SDK",
+  "ticker": null,
+  "coingecko": null,
+  "category": "Infrastructure",
+  "website": "https://cosmos.network",
+  "stage": 5,
+  "stageNote": "ML-DSA-65 account and consensus keys ship in SDK v0.55 / CometBFT v0.40. Each chain must opt in.",
+  "schemes": [
+   "secp256k1",
+   "Ed25519"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA-65"
+  ],
+  "migration": "Opt-in per chain",
+  "migrationNote": "No in-place migration for user accounts; funds move to new keys.",
+  "difficulty": "Hard",
+  "difficultyNote": "Every app chain upgrades separately; IBC counterparties must upgrade first.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "cosmos-pq"
+  ]
+ },
+ {
+  "slug": "coinbase",
+  "name": "Coinbase",
+  "ticker": null,
+  "coingecko": null,
+  "category": "Custody",
+  "website": "https://www.coinbase.com",
+  "stage": 2,
+  "stageNote": "Internal Code Red. Says most custodied BTC already sits on addresses with undisclosed public keys.",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "Most custodied BTC on addresses with undisclosed keys (company statement).",
+  "pqApproach": [],
+  "migration": "Custody hardening",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "",
+  "people": [
+   "Brian Armstrong",
+   "Yehuda Lindell"
+  ],
+  "targets": [
+   {
+    "label": "Further protections",
+    "date": "2026-12-31",
+    "sources": [
+     "armstrong"
+    ]
+   }
+  ],
+  "sources": [
+   "armstrong",
+   "lindell"
+  ]
+ },
+ {
+  "slug": "tether",
+  "name": "Tether (USDT)",
+  "ticker": "USDT",
+  "coingecko": "tether",
+  "category": "Stablecoin",
+  "website": "https://tether.to",
+  "stage": null,
+  "stageNote": "Not yet assessed.",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "TBD",
+  "migrationNote": "",
+  "difficulty": "TBD",
+  "difficultyNote": "",
+  "people": [],
+  "targets": [],
+  "sources": []
+ },
+ {
+  "slug": "tron",
+  "name": "TRON",
+  "ticker": "TRX",
+  "coingecko": "tron",
+  "category": "L1",
+  "website": "https://tron.network",
+  "stage": null,
+  "stageNote": "Not yet assessed.",
+  "schemes": [
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "TBD",
+  "migrationNote": "",
+  "difficulty": "TBD",
+  "difficultyNote": "",
+  "people": [],
+  "targets": [],
+  "sources": []
+ },
+ {
+  "slug": "dogecoin",
+  "name": "Dogecoin",
+  "ticker": "DOGE",
+  "coingecko": "dogecoin",
+  "category": "L1",
+  "website": "https://dogecoin.com",
+  "stage": null,
+  "stageNote": "Not yet assessed.",
+  "schemes": [
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "TBD",
+  "migrationNote": "",
+  "difficulty": "TBD",
+  "difficultyNote": "",
+  "people": [],
+  "targets": [],
+  "sources": []
+ },
+ {
+  "slug": "avalanche",
+  "name": "Avalanche",
+  "ticker": "AVAX",
+  "coingecko": "avalanche-2",
+  "category": "L1",
+  "website": "https://www.avax.network",
+  "stage": 2,
+  "stageNote": "Post-quantum working group; smart-wallet auth on EVM chains and P/X-Chain signing proposed (second-hand).",
+  "schemes": [
+   "ECDSA (secp256k1)",
+   "BLS"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Undecided",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "",
+  "people": [
+   "Emin Gün Sirer"
+  ],
+  "targets": [],
+  "sources": [
+   "theblock-chains"
+  ]
+ }
+]

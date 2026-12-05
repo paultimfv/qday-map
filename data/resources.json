@@ -1,0 +1,93 @@
+[
+ {
+  "target": "ECC-256",
+  "year": 2017,
+  "date": "2017-06-21",
+  "who": "Roetteler et al.",
+  "logical": 2330,
+  "physical": null,
+  "toffoli": null,
+  "note": "Upper bound 9n + 2⌈log₂n⌉ + 10 logical qubits for n = 256",
+  "sources": [
+   "roetteler2017"
+  ]
+ },
+ {
+  "target": "ECC-256",
+  "year": 2022,
+  "date": "2022-01-25",
+  "who": "Webber et al.",
+  "logical": null,
+  "physical": 13000000,
+  "note": "Break a Bitcoin key within one day",
+  "sources": [
+   "webber2022"
+  ]
+ },
+ {
+  "target": "ECC-256",
+  "year": 2023,
+  "date": "2023-06-14",
+  "who": "Litinski",
+  "logical": null,
+  "physical": null,
+  "toffoli": 50000000,
+  "note": "50 million Toffoli gates on an active-volume architecture",
+  "sources": [
+   "litinski2023"
+  ]
+ },
+ {
+  "target": "ECC-256",
+  "year": 2026,
+  "date": "2026-03-31",
+  "who": "Google Quantum AI (Babbush et al.)",
+  "logical": 1200,
+  "physical": 500000,
+  "toffoli": 90000000,
+  "note": "Under 500,000 physical qubits, superconducting, runs in minutes",
+  "sources": [
+   "google-rd",
+   "google-2029",
+   "babbush-prx"
+  ]
+ },
+ {
+  "target": "ECC-256",
+  "year": 2026.7,
+  "date": "2026-09-08",
+  "who": "IonQ",
+  "logical": 1457,
+  "physical": 19397,
+  "toffoli": 39000000,
+  "note": "Trapped-ion design, about 26 days per key",
+  "sources": [
+   "ionq-ecdlp"
+  ],
+  "hardware": "trapped-ion"
+ },
+ {
+  "target": "RSA-2048",
+  "year": 2019,
+  "date": "2019-05-23",
+  "who": "Gidney and Ekerå",
+  "logical": null,
+  "physical": 20000000,
+  "note": "8 hours",
+  "sources": [
+   "gidney2019"
+  ]
+ },
+ {
+  "target": "RSA-2048",
+  "year": 2025,
+  "date": "2025-05-21",
+  "who": "Gidney",
+  "logical": null,
+  "physical": 1000000,
+  "note": "Under a million noisy qubits, under a week",
+  "sources": [
+   "gidney2025"
+  ]
+ }
+]

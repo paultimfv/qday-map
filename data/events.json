@@ -1,0 +1,560 @@
+[
+ {
+  "date": "2010-07-10",
+  "title": "Satoshi: if signatures weaken gradually, coins can be re-signed to a stronger algorithm",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "satoshi-2010"
+  ],
+  "key": true,
+  "short": "Satoshi on re-signing coins"
+ },
+ {
+  "date": "2017-06-21",
+  "title": "Roetteler et al. estimate about 2,330 logical qubits to break 256-bit elliptic curves",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "roetteler2017"
+  ],
+  "key": false
+ },
+ {
+  "date": "2019-05-23",
+  "title": "Gidney and Ekerå: RSA-2048 in 8 hours with 20 million noisy qubits",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "gidney2019"
+  ],
+  "key": true,
+  "short": "RSA: 20M qubits"
+ },
+ {
+  "date": "2022-01-25",
+  "title": "Webber et al.: 13 million physical qubits to break a Bitcoin key within a day",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "webber2022"
+  ],
+  "key": true,
+  "short": "ECC: 13M qubits"
+ },
+ {
+  "date": "2022",
+  "title": "Algorand state proofs, signed with Falcon, go live",
+  "entity": "algorand",
+  "lane": "crypto",
+  "sources": [
+   "algorand-v5"
+  ],
+  "key": false
+ },
+ {
+  "date": "2024-08-13",
+  "title": "NIST finalizes FIPS 203, 204 and 205",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "nist-fips"
+  ],
+  "key": true,
+  "short": "NIST PQ standards final"
+ },
+ {
+  "date": "2025-03-20",
+  "title": "UK NCSC sets 2028, 2031 and 2035 migration milestones",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "ncsc-timelines"
+  ],
+  "key": false
+ },
+ {
+  "date": "2025-05-21",
+  "title": "Gidney: RSA-2048 with under a million noisy qubits in under a week",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "gidney2025"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-01-29",
+  "title": "EIP-8141 (Frame Transaction) created, an account-level off-ramp from ECDSA",
+  "entity": "ethereum",
+  "lane": "crypto",
+  "sources": [
+   "eip8141"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-02-11",
+  "title": "BIP-360 (P2MR) merged into the BIPs repo as a draft",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "bip360",
+   "bip360-news"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-03-31",
+  "title": "Google: secp256k1 breakable with under 1,200 logical and under 500,000 physical qubits",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "google-rd"
+  ],
+  "key": true,
+  "short": "Google: <500k qubits"
+ },
+ {
+  "date": "2026-04-24",
+  "title": "Q-Day Prize: a 15-bit elliptic-curve key broken on public quantum hardware",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "qday-prize"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-04-20",
+  "title": "Ripple publishes an XRP Ledger roadmap targeting full readiness by 2028",
+  "entity": "xrp-ledger",
+  "lane": "crypto",
+  "sources": [
+   "ripple-pq"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-05-20",
+  "title": "Glassnode: 1.92M BTC structurally exposed, 4.12M operationally",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "glassnode"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-06-19",
+  "title": "IOG launches the Cardano Vision 2026 post-quantum research program",
+  "entity": "cardano",
+  "lane": "crypto",
+  "sources": [
+   "iog-vision"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-07-20",
+  "title": "NEAR ships ML-DSA-65 account keys on mainnet",
+  "entity": "near",
+  "lane": "crypto",
+  "sources": [
+   "near-roadmap"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-07-24",
+  "title": "Bitcoin Quantum Security Consortium founded with $15M over three years",
+  "entity": null,
+  "lane": "crypto",
+  "sources": [
+   "bsc-galaxy"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-07-28",
+  "title": "Zcash NU6.3 activates Ironwood quantum recoverability",
+  "entity": "zcash",
+  "lane": "crypto",
+  "sources": [
+   "zcash-nu63",
+   "zip2005"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-07-30",
+  "title": "IBM and UChicago run logical circuits on 70 logical qubits",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "ibm-uchicago"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-08-16",
+  "title": "Algorand v5.0.0 brings native Falcon-1024 accounts",
+  "entity": "algorand",
+  "lane": "crypto",
+  "sources": [
+   "algorand-v5"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-08-21",
+  "title": "Babbush et al. published in PRX Quantum: ≤1,200 logical qubits, attack in minutes",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "babbush-prx"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-09-08",
+  "title": "IonQ: secp256k1 in about 26 days on 19,397 trapped-ion qubits",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "ionq-ecdlp"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-11-23",
+  "title": "Ethereum Foundation: December 2028 target, 2029 internal deadline",
+  "entity": "ethereum",
+  "lane": "crypto",
+  "sources": [
+   "ef-pqai0"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-11-30",
+  "title": "Anthropic papers describe a theoretical quantum attack on lattice math; reviewers call its cost impractical",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "anthropic-lattice"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "NSA urges immediate move to post-quantum crypto after AI labs disclose findings",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "nsa-release"
+  ],
+  "key": true,
+  "short": "NSA: migrate now"
+ },
+ {
+  "date": "2026-12-02",
+  "title": "CISA, NSA and ONCD: advances \"do not present an immediate and widespread threat\"",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "cisa-joint"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-02",
+  "title": "Joint industry statement backs the US guidance",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "anthropic-joint"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Solana targets post-quantum asset security on mainnet by March 31, 2027",
+  "entity": "solana",
+  "lane": "crypto",
+  "sources": [
+   "solana-pq",
+   "anza-pq"
+  ],
+  "key": true,
+  "short": "Solana sets date"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Nine Bitcoin developers commit to drafting post-quantum proposals by end of January",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "corallo"
+  ],
+  "key": true,
+  "short": "Bitcoin devs commit"
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Polygon: native post-quantum signatures live on devnet",
+  "entity": "polygon",
+  "lane": "crypto",
+  "sources": [
+   "polygon"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Arc mainnet verifies SLH-DSA signatures; Circle announces a USDC and CCTP program",
+  "entity": "arc",
+  "lane": "crypto",
+  "sources": [
+   "arc",
+   "circle"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Starknet L1 announced: testnet in 45 days, hash-based signatures",
+  "entity": "starknet",
+  "lane": "crypto",
+  "sources": [
+   "starknet-l1"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "EIP-8530 drafted: replace BLS validator signatures with XMSS",
+  "entity": "ethereum",
+  "lane": "crypto",
+  "sources": [
+   "eip8530"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Coinbase calls a Code Red on post-quantum protections",
+  "entity": "coinbase",
+  "lane": "crypto",
+  "sources": [
+   "armstrong"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Ripple pulls the XRP Ledger target from 2028 to 2027",
+  "entity": "xrp-ledger",
+  "lane": "crypto",
+  "sources": [
+   "coindesk-xrp"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "TON says it is evaluating post-quantum schemes",
+  "entity": "ton",
+  "lane": "crypto",
+  "sources": [
+   "ton-core"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "FT, via relays: the AI lab findings did not crack RSA-2048",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "watcherguru-ft"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Espresso shows quantum-safe Bitcoin spends under today's rules, mined in blocks 978,456 and 978,560",
+  "entity": "espresso",
+  "lane": "crypto",
+  "sources": [
+   "espresso-pqsb"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Draft ZIP 2007 (Amber) posted for Zcash transparent funds",
+  "entity": "zcash",
+  "lane": "crypto",
+  "sources": [
+   "zcash-amber"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Coins dormant about 17.5 years move 3,700 BTC",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "gate-dec4"
+  ],
+  "key": false
+ },
+ {
+  "date": "2027-01-17",
+  "title": "Starknet L1 testnet (45 days after announcement)",
+  "entity": "starknet",
+  "lane": "crypto",
+  "sources": [
+   "starknet-l1"
+  ],
+  "future": true,
+  "key": true,
+  "short": "Starknet L1 testnet"
+ },
+ {
+  "date": "2027-01-31",
+  "title": "Bitcoin post-quantum proposal set due",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "corallo"
+  ],
+  "future": true,
+  "key": true,
+  "short": "Bitcoin proposals due"
+ },
+ {
+  "date": "2027-03-31",
+  "title": "Solana post-quantum asset security on mainnet",
+  "entity": "solana",
+  "lane": "crypto",
+  "sources": [
+   "solana-pq"
+  ],
+  "future": true,
+  "key": true,
+  "short": "Solana PQ mainnet"
+ },
+ {
+  "date": "2027-12-31",
+  "title": "Solana and NEAR post-quantum consensus targets",
+  "entity": null,
+  "lane": "crypto",
+  "sources": [
+   "solana-pq",
+   "near-roadmap"
+  ],
+  "future": true,
+  "key": true,
+  "short": "SOL, NEAR PQ consensus"
+ },
+ {
+  "date": "2028-12-01",
+  "title": "Ethereum target set at Devcon",
+  "entity": "ethereum",
+  "lane": "crypto",
+  "sources": [
+   "ef-pqai0"
+  ],
+  "future": true,
+  "key": true,
+  "short": "Ethereum target"
+ },
+ {
+  "date": "2029-06-01",
+  "title": "IBM Starling: 200 logical qubits (company target)",
+  "entity": null,
+  "lane": "threat",
+  "sources": [
+   "ibm-roadmap"
+  ],
+  "future": true,
+  "key": true,
+  "short": "IBM Starling"
+ },
+ {
+  "date": "2029-01-01",
+  "title": "Google's own post-quantum migration target",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "google-2029"
+  ],
+  "future": true,
+  "key": true,
+  "short": "Google migrates"
+ },
+ {
+  "date": "2030-12-31",
+  "title": "US federal systems: post-quantum key establishment",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "us-deadlines"
+  ],
+  "future": true,
+  "key": true,
+  "short": "US: PQ key exchange"
+ },
+ {
+  "date": "2030-12-31",
+  "title": "NIST: 112-bit and 128-bit ECC signatures deprecated after 2030",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "nist-ir8547"
+  ],
+  "future": true,
+  "key": true,
+  "short": "NIST deprecates ECC"
+ },
+ {
+  "date": "2031-01-01",
+  "title": "UK NCSC: highest-priority migration complete",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "ncsc-timelines"
+  ],
+  "future": true,
+  "key": true,
+  "short": "UK priority systems"
+ },
+ {
+  "date": "2031-12-31",
+  "title": "US federal systems: post-quantum signatures",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "us-deadlines"
+  ],
+  "future": true,
+  "key": true,
+  "short": "US: PQ signatures"
+ },
+ {
+  "date": "2035-12-31",
+  "title": "NIST disallows quantum-vulnerable signatures; UK migration complete",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "nist-ir8547",
+   "ncsc-timelines"
+  ],
+  "future": true,
+  "key": true,
+  "short": "ECC disallowed"
+ }
+]

@@ -1,0 +1,526 @@
+{
+ "galaxy-thorn": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "pantera": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "corallo": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "cisa-joint": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "immediate and widespread threat"
+ },
+ "nsa-release": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Frontier SI"
+ },
+ "espresso-pqsb": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "fisch": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "valsorda": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "P-384"
+ },
+ "bsc-galaxy": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Consortium"
+ },
+ "anthropic-joint": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "accelerate the migration"
+ },
+ "presidio": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "quantum"
+ },
+ "bip361": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "freeze"
+ },
+ "glassnode": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "4.12M"
+ },
+ "bip360": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "360"
+ },
+ "garg": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "armstrong": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "dario": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "risq-btc": {
+  "status": "reachable",
+  "http": 200,
+  "checked": "2026-12-04"
+ },
+ "risq-method": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "risq"
+ },
+ "pq-eth": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "quantum"
+ },
+ "ef-pqai0": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2028"
+ },
+ "risq-eth": {
+  "status": "reachable",
+  "http": 200,
+  "checked": "2026-12-04"
+ },
+ "drake": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "lindell": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "bip360-news": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "BIP-360"
+ },
+ "eip8530": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "XMSS"
+ },
+ "eip8141": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "post-quantum"
+ },
+ "solana-pq": {
+  "status": "unreachable",
+  "http": 429,
+  "checked": "2026-12-04"
+ },
+ "anza-pq": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Falcon"
+ },
+ "zcash-nu63": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Ironwood"
+ },
+ "zip2005": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Quantum Recoverability"
+ },
+ "starknet-l1": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "forklog-glassnode": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "6.26 million"
+ },
+ "polygon": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "arc": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "circle": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "zcash-bonsai": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Bonsai"
+ },
+ "muneeb": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "satoshi-2010": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "stronger signature algorithm"
+ },
+ "near-roadmap": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "ML-DSA"
+ },
+ "forklog-chaincode": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Chaincode"
+ },
+ "coindesk-xrp": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "moved its target ... from 2028 to 2027"
+ },
+ "zcash-amber": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Amber"
+ },
+ "lopp-game": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "quantum"
+ },
+ "sui-pq": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "ML-DSA"
+ },
+ "ton-core": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "evaluating existing post-quantum algorithms suitable for implementation"
+ },
+ "theblock-chains": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "BNB Chain aims to begin testnet deployment in January"
+ },
+ "ripple-pq": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2028"
+ },
+ "algorand-v5": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Falcon"
+ },
+ "cosmos-pq": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "ML-DSA"
+ },
+ "circle-roadmap": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "quantum"
+ },
+ "iog-vision": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "quantum"
+ },
+ "roetteler2017": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "9n"
+ },
+ "webber2022": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "13"
+ },
+ "litinski2023": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "50 million Toffoli"
+ },
+ "qday-prize": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "broke a 15-bit elliptic curve key on publicly accessible quantum hardware"
+ },
+ "google-rd": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "1,200"
+ },
+ "gidney2025": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "less than a million noisy qubits"
+ },
+ "gidney2019": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "20 million noisy qubits"
+ },
+ "google-2029": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "a 2029 target for migration to post-quantum cryptography"
+ },
+ "babbush-prx": {
+  "status": "unreachable",
+  "http": 403,
+  "checked": "2026-12-04"
+ },
+ "qrl-weekly": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "ETA"
+ },
+ "ionq-ecdlp": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "elliptic"
+ },
+ "ibm-roadmap": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Starling"
+ },
+ "google-willow": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Willow"
+ },
+ "ibm-uchicago": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "logical"
+ },
+ "quantinuum-roadmap": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Apollo"
+ },
+ "quantinuum-helios": {
+  "status": "unreachable",
+  "http": 403,
+  "checked": "2026-12-04"
+ },
+ "starknet-qcr": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "Stark"
+ },
+ "fips204": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "FIPS 204 final, published August 13, 2024"
+ },
+ "fips205": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "FIPS 205 final, published August 13, 2024"
+ },
+ "ionq-roadmap": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "logical"
+ },
+ "ef-8to12": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2029"
+ },
+ "google-2032": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2032"
+ },
+ "nist-fips": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "FIPS 203"
+ },
+ "joyce": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "prince": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "bitwise": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "minordissent": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "falcon-spec": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "666"
+ },
+ "watcherguru-ft": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
+ },
+ "ncsc-timelines": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "By 2031"
+ },
+ "schroeder": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "cypherpunk"
+ },
+ "nist-ir8547": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2035"
+ },
+ "us-deadlines": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2031"
+ },
+ "coingecko": {
+  "status": "live",
+  "checked": "2026-12-04"
+ },
+ "bip340": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "64-byte"
+ },
+ "rfc8032": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "64 octets"
+ },
+ "anthropic-lattice": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "lattice"
+ },
+ "ecdsa-wiki": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "DER"
+ },
+ "gri-2025": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "28-49%"
+ },
+ "gate-dec4": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "3,700"
+ },
+ "p11-worstcase": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-04",
+  "phrase": "2029"
+ }
+}

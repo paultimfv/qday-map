@@ -1,0 +1,815 @@
+[
+ {
+  "id": "nsa-release",
+  "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+  "title": "NSA advises immediate transition to post-quantum cryptography to protect national security systems",
+  "publisher": "NSA",
+  "published": "2026-12-02",
+  "kind": "primary",
+  "check": "Frontier SI"
+ },
+ {
+  "id": "cisa-joint",
+  "url": "https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities",
+  "title": "Joint statement on recent advances in cryptographic and cybersecurity capabilities",
+  "publisher": "ONCD, NSA, CISA",
+  "published": "2026-12-02",
+  "kind": "primary",
+  "check": "immediate and widespread threat"
+ },
+ {
+  "id": "anthropic-joint",
+  "url": "https://www.anthropic.com/news/joint-statement-post-quantum-cryptography",
+  "title": "Joint statement on post-quantum cryptography",
+  "publisher": "Anthropic",
+  "published": "2026-12-02",
+  "kind": "primary",
+  "check": "accelerate the migration"
+ },
+ {
+  "id": "valsorda",
+  "url": "https://words.filippo.io/nsa-advisory/",
+  "title": "What to make of the NSA advisory",
+  "publisher": "Filippo Valsorda",
+  "published": "2026-12-02",
+  "kind": "primary",
+  "check": "P-384"
+ },
+ {
+  "id": "bsc-galaxy",
+  "url": "https://www.galaxy.com/insights/research/bitcoin-quantum-security-consortium",
+  "title": "Bitcoin Quantum Security Consortium",
+  "publisher": "Galaxy Research",
+  "published": "2026-07-24",
+  "kind": "primary",
+  "check": "Consortium"
+ },
+ {
+  "id": "galaxy-thorn",
+  "url": "https://x.com/intangiblecoins/status/2128969743403020775",
+  "title": "Mathpocalypse Now?",
+  "publisher": "Alex Thorn, Galaxy (X article)",
+  "published": "2026-12-04",
+  "kind": "social"
+ },
+ {
+  "id": "pantera",
+  "url": "https://x.com/cosmo_jiang/status/2128513803541172517",
+  "title": "Post-quantum blockchain security in the age of AI",
+  "publisher": "Cosmo Jiang, Pantera (X article)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "corallo",
+  "url": "https://x.com/TheBlueMatt/status/2128598941738709310",
+  "title": "Letter from nine Bitcoin developers on post-quantum signatures",
+  "publisher": "Matt Corallo (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "presidio",
+  "url": "https://presidiobtc.github.io/bitcoin-quantum",
+  "title": "Bitcoin's quantum readiness",
+  "publisher": "Presidio Bitcoin",
+  "published": "2026-04-01",
+  "kind": "primary",
+  "check": "quantum"
+ },
+ {
+  "id": "bip360",
+  "url": "https://github.com/bitcoin/bips/blob/master/bip-0360.mediawiki",
+  "title": "BIP-360: Pay to Merkle Root (P2MR)",
+  "publisher": "bitcoin/bips",
+  "published": "2026-02-11",
+  "kind": "primary",
+  "check": "360"
+ },
+ {
+  "id": "bip360-news",
+  "url": "https://cointelegraph.com/news/bitcoin-s-quantum-upgrade-path-what-bip-360-changes-and-what-it-does-not",
+  "title": "Bitcoin's quantum upgrade path: what BIP-360 changes and what it does not",
+  "publisher": "Cointelegraph",
+  "published": "2026-02",
+  "kind": "secondary",
+  "check": "BIP-360"
+ },
+ {
+  "id": "bip361",
+  "url": "https://decrypt.co/364450/new-bitcoin-proposal-would-freeze-coins-to-counter-quantum-threat",
+  "title": "New Bitcoin proposal would freeze coins to counter quantum threat",
+  "publisher": "Decrypt",
+  "published": "2026-04",
+  "kind": "secondary",
+  "check": "freeze"
+ },
+ {
+  "id": "espresso-pqsb",
+  "url": "https://x.com/EspressoSys/status/2128882010231918709",
+  "title": "The first practical path to quantum-safe Bitcoin",
+  "publisher": "Espresso Systems (X article)",
+  "published": "2026-12-04",
+  "kind": "social"
+ },
+ {
+  "id": "fisch",
+  "url": "https://x.com/benafisch/status/2128536796908703766",
+  "title": "You do not have to wait for a protocol upgrade",
+  "publisher": "Ben Fisch (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "risq-btc",
+  "url": "https://btc.risqlist.org",
+  "title": "Bitcoin Risq List",
+  "publisher": "Project Eleven",
+  "published": "2026-12-03",
+  "kind": "primary"
+ },
+ {
+  "id": "risq-eth",
+  "url": "https://eth.risqlist.org",
+  "title": "Ethereum Risq List",
+  "publisher": "Project Eleven",
+  "published": "2026-12-04",
+  "kind": "primary"
+ },
+ {
+  "id": "risq-method",
+  "url": "https://github.com/p-11/bitcoin-risq-list-query",
+  "title": "Bitcoin Risq List query (open source)",
+  "publisher": "Project Eleven",
+  "published": "2025-08-18",
+  "kind": "primary",
+  "check": "risq"
+ },
+ {
+  "id": "glassnode",
+  "url": "https://research.glassnode.com/measuring-bitcoins-quantum-exposed-supply/",
+  "title": "Measuring Bitcoin's quantum-exposed supply",
+  "publisher": "Glassnode",
+  "published": "2026-05-20",
+  "kind": "primary",
+  "check": "4.12M"
+ },
+ {
+  "id": "forklog-glassnode",
+  "url": "https://forklog.com/en/glassnode-assesses-bitcoin-with-exposed-public-keys/",
+  "title": "Glassnode assesses bitcoin with exposed public keys",
+  "publisher": "ForkLog",
+  "published": "2026-10-09",
+  "kind": "secondary",
+  "check": "6.26 million"
+ },
+ {
+  "id": "forklog-chaincode",
+  "url": "https://forklog.com/en/chaincode-labs-sizes-up-the-quantum-threat-to-bitcoin/",
+  "title": "Chaincode Labs sizes up the quantum threat to Bitcoin",
+  "publisher": "ForkLog",
+  "published": "2025-05",
+  "kind": "secondary",
+  "check": "Chaincode"
+ },
+ {
+  "id": "lopp-game",
+  "url": "https://blog.lopp.net/quantum-attack-game-theory/",
+  "title": "Quantum attack game theory",
+  "publisher": "Jameson Lopp",
+  "published": "2026",
+  "kind": "primary",
+  "check": "quantum"
+ },
+ {
+  "id": "garg",
+  "url": "https://x.com/avichal/status/2128515383225434328",
+  "title": "This may be great for BTC, ETH, SOL",
+  "publisher": "Avichal Garg (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "armstrong",
+  "url": "https://x.com/brian_armstrong/status/2128548577576104301",
+  "title": "Code Red note to Coinbase staff",
+  "publisher": "Brian Armstrong (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "dario",
+  "url": "https://x.com/dario_nakamoto/status/2128830798987993449",
+  "title": "Worst-case economics of a quantum attack",
+  "publisher": "Dario Nakamoto (X)",
+  "published": "2026-12-04",
+  "kind": "social"
+ },
+ {
+  "id": "satoshi-2010",
+  "url": "https://satoshi.nakamotoinstitute.org/posts/bitcointalk/177",
+  "title": "Re: Major Meltdown",
+  "publisher": "Satoshi Nakamoto, BitcoinTalk",
+  "published": "2010-07-10",
+  "kind": "primary",
+  "check": "stronger signature algorithm"
+ },
+ {
+  "id": "pq-eth",
+  "url": "https://pq.ethereum.org",
+  "title": "Post-Quantum Ethereum",
+  "publisher": "Ethereum Foundation",
+  "published": "2026-06-27",
+  "kind": "primary",
+  "check": "quantum"
+ },
+ {
+  "id": "ef-pqai0",
+  "url": "https://blog.ethereum.org/2026/11/23/pqai-0",
+  "title": "PQAI #0",
+  "publisher": "Ethereum Foundation blog",
+  "published": "2026-11-23",
+  "kind": "primary",
+  "check": "2028"
+ },
+ {
+  "id": "eip8141",
+  "url": "https://eips.ethereum.org/EIPS/eip-8141",
+  "title": "EIP-8141: Frame Transaction",
+  "publisher": "Ethereum EIPs",
+  "published": "2026-01-29",
+  "kind": "primary",
+  "check": "post-quantum"
+ },
+ {
+  "id": "eip8530",
+  "url": "https://eips.ethereum.org/EIPS/eip-8530",
+  "title": "EIP-8530: Post-quantum consensus signatures, replace BLS with XMSS",
+  "publisher": "Ethereum EIPs",
+  "published": "2026-12-03",
+  "kind": "primary",
+  "check": "XMSS"
+ },
+ {
+  "id": "drake",
+  "url": "https://x.com/drakefjustin/status/2128545577956782355",
+  "title": "We are in cryptographic war mode",
+  "publisher": "Justin Drake (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "lindell",
+  "url": "https://x.com/LindellYehuda/status/2128466105882624504",
+  "title": "Not a break that can be run today",
+  "publisher": "Yehuda Lindell (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "solana-pq",
+  "url": "https://solana.com/news/solana-is-going-post-quantum",
+  "title": "Solana is going post-quantum",
+  "publisher": "Solana Foundation",
+  "published": "2026-12-03",
+  "kind": "primary",
+  "check": "March 31, 2027"
+ },
+ {
+  "id": "anza-pq",
+  "url": "https://www.anza.xyz/blog/solanas-post-quantum-path-in-the-ai-era",
+  "title": "Solana's post-quantum path in the AI era",
+  "publisher": "Anza",
+  "published": "2026-12-03",
+  "kind": "primary",
+  "check": "Falcon"
+ },
+ {
+  "id": "zcash-nu63",
+  "url": "https://z.cash/upgrade/nu6-3/",
+  "title": "NU6.3 network upgrade",
+  "publisher": "Zcash",
+  "published": "2026-07-28",
+  "kind": "primary",
+  "check": "Ironwood"
+ },
+ {
+  "id": "zip2005",
+  "url": "https://zips.z.cash/zip-2005",
+  "title": "ZIP 2005: Ironwood quantum recoverability",
+  "publisher": "Zcash ZIPs",
+  "published": "2026",
+  "kind": "primary",
+  "check": "Quantum Recoverability"
+ },
+ {
+  "id": "zcash-amber",
+  "url": "https://forum.zcashcommunity.com/t/zip-proposal-amber-quantum-recoverability-for-transparent-funds-draft-text-for-zip-2007/59912",
+  "title": "ZIP proposal Amber: quantum recoverability for transparent funds (draft ZIP 2007)",
+  "publisher": "Zcash Community Forum",
+  "published": "2026-12-04",
+  "kind": "primary",
+  "check": "Amber"
+ },
+ {
+  "id": "zcash-bonsai",
+  "url": "https://bonsai.zakura.com/",
+  "title": "Bonsai",
+  "publisher": "Zakura",
+  "published": "2026-12-03",
+  "kind": "primary",
+  "check": "Bonsai"
+ },
+ {
+  "id": "near-roadmap",
+  "url": "https://www.near.org/blog/near-quantum-safe-roadmap",
+  "title": "Quantum-safe NEAR: the roadmap to post-quantum security",
+  "publisher": "NEAR",
+  "published": "2026-08-24",
+  "kind": "primary",
+  "check": "ML-DSA"
+ },
+ {
+  "id": "starknet-l1",
+  "url": "https://x.com/EliBenSasson/status/2128529650976473282",
+  "title": "Starknet L1: post-quantum money",
+  "publisher": "Eli Ben-Sasson (X article)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "starknet-qcr",
+  "url": "https://quantumcomputingreport.com/?p=43617",
+  "title": "StarkWare post-quantum roadmap",
+  "publisher": "Quantum Computing Report",
+  "published": "2026",
+  "kind": "secondary",
+  "check": "Stark"
+ },
+ {
+  "id": "polygon",
+  "url": "https://x.com/0xPolygon/status/2128574733054566784",
+  "title": "How Polygon is preparing for post-quantum cryptography",
+  "publisher": "Polygon (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "arc",
+  "url": "https://x.com/arc/status/2128601979169726528",
+  "title": "Arc mainnet supports SLH-DSA verification",
+  "publisher": "Arc (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "circle",
+  "url": "https://x.com/circle/status/2128603204112073061",
+  "title": "Circle's post-quantum program",
+  "publisher": "Circle (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "circle-roadmap",
+  "url": "https://blockchain.news/news/circle-post-quantum-security-roadmap",
+  "title": "Circle post-quantum security roadmap",
+  "publisher": "Blockchain.news",
+  "published": "2026-05",
+  "kind": "secondary",
+  "check": "quantum"
+ },
+ {
+  "id": "muneeb",
+  "url": "https://x.com/muneeb/status/2128582379002335268",
+  "title": "Advance warning of a zero-day",
+  "publisher": "Muneeb Ali (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "algorand-v5",
+  "url": "https://algorand.co/blog/algorand-v5.0.0-is-here.-heres-what-it-means-for-you",
+  "title": "Algorand v5.0.0 is here",
+  "publisher": "Algorand Foundation",
+  "published": "2026-08-16",
+  "kind": "primary",
+  "check": "Falcon"
+ },
+ {
+  "id": "sui-pq",
+  "url": "https://www.sui.io/blog/making-sui-quantum-ready",
+  "title": "Making Sui quantum-ready",
+  "publisher": "Sui",
+  "published": "2026-08-06",
+  "kind": "primary",
+  "check": "ML-DSA"
+ },
+ {
+  "id": "ripple-pq",
+  "url": "https://ripple.com/insights/post-quantum-readiness-on-the-xrp-ledger/",
+  "title": "Post-quantum readiness on the XRP Ledger",
+  "publisher": "Ripple",
+  "published": "2026-04-20",
+  "kind": "primary",
+  "check": "2028"
+ },
+ {
+  "id": "coindesk-xrp",
+  "url": "https://www.coindesk.com/tech/2026/12/04/ripple-makes-xrp-ledger-s-quantum-defenses-a-2027-priority-after-u-s-warning",
+  "title": "Ripple makes XRP Ledger's quantum defenses a 2027 priority after U.S. warning",
+  "publisher": "CoinDesk",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "2027"
+ },
+ {
+  "id": "cosmos-pq",
+  "url": "https://docs.cosmos.network/sdk/latest/keys/post-quantum-keys",
+  "title": "Post-quantum keys",
+  "publisher": "Cosmos SDK docs",
+  "published": "2026",
+  "kind": "primary",
+  "check": "ML-DSA"
+ },
+ {
+  "id": "iog-vision",
+  "url": "https://www.iog.io/news/cardano-vision-2026-the-research-program-securing-cardano",
+  "title": "Cardano Vision 2026: the research program securing Cardano",
+  "publisher": "IOG",
+  "published": "2026-06-19",
+  "kind": "primary",
+  "check": "quantum"
+ },
+ {
+  "id": "qrl-weekly",
+  "url": "https://www.theqrl.org/weekly/2026-november-27/",
+  "title": "QRL weekly, November 27, 2026",
+  "publisher": "QRL",
+  "published": "2026-11-27",
+  "kind": "primary",
+  "check": "ETA"
+ },
+ {
+  "id": "ton-core",
+  "url": "https://t.me/toncore/138",
+  "title": "TON Core statement on post-quantum",
+  "publisher": "TON Core (Telegram)",
+  "published": "2026-12-03",
+  "kind": "primary",
+  "check": "quantum"
+ },
+ {
+  "id": "theblock-chains",
+  "url": "https://www.theblock.co/news/ecosystems/2026-12-03-solana-ethereum-major-blockchains-advance-post-quantum-roadmaps-fresh-cryptography-scares-449707",
+  "title": "Solana, Ethereum and major blockchains advance post-quantum roadmaps",
+  "publisher": "The Block",
+  "published": "2026-12-03",
+  "kind": "secondary",
+  "check": "quantum"
+ },
+ {
+  "id": "google-rd",
+  "url": "https://research.google/blog/safeguarding-cryptocurrency-by-disclosing-quantum-vulnerabilities-responsibly/",
+  "title": "Safeguarding cryptocurrency by disclosing quantum vulnerabilities responsibly",
+  "publisher": "Google Research",
+  "published": "2026-03-31",
+  "kind": "primary",
+  "check": "1,200"
+ },
+ {
+  "id": "babbush-prx",
+  "url": "https://doi.org/10.1103/j3xf-bw18",
+  "title": "Securing elliptic curve cryptocurrencies against quantum vulnerabilities",
+  "publisher": "Babbush et al., PRX Quantum 7, 031001",
+  "published": "2026-08-21",
+  "kind": "primary"
+ },
+ {
+  "id": "ionq-ecdlp",
+  "url": "https://eprint.iacr.org/2026/1916",
+  "title": "Computing 256-bit elliptic curve discrete logarithms in 26 days on a fault-tolerant trapped-ion quantum computer with 20,000 qubits",
+  "publisher": "IonQ, IACR ePrint 2026/1916",
+  "published": "2026-09-08",
+  "kind": "primary",
+  "check": "elliptic"
+ },
+ {
+  "id": "roetteler2017",
+  "url": "https://arxiv.org/abs/1706.06752",
+  "title": "Quantum resource estimates for computing elliptic curve discrete logarithms",
+  "publisher": "Roetteler, Naehrig, Svore, Lauter (arXiv)",
+  "published": "2017-06-21",
+  "kind": "primary",
+  "check": "9n"
+ },
+ {
+  "id": "webber2022",
+  "url": "https://arxiv.org/abs/2108.12371",
+  "title": "The impact of hardware specifications on reaching quantum advantage in the fault tolerant regime",
+  "publisher": "Webber et al., AVS Quantum Science (arXiv)",
+  "published": "2022-01-25",
+  "kind": "primary",
+  "check": "13"
+ },
+ {
+  "id": "litinski2023",
+  "url": "https://arxiv.org/abs/2306.08585",
+  "title": "How to compute a 256-bit elliptic curve private key with only 50 million Toffoli gates",
+  "publisher": "Litinski (arXiv)",
+  "published": "2023-06-14",
+  "kind": "primary",
+  "check": "50 million Toffoli"
+ },
+ {
+  "id": "gidney2019",
+  "url": "https://arxiv.org/abs/1905.09749",
+  "title": "How to factor 2048 bit RSA integers in 8 hours using 20 million noisy qubits",
+  "publisher": "Gidney, Ekerå (arXiv)",
+  "published": "2019-05-23",
+  "kind": "primary",
+  "check": "20 million noisy qubits"
+ },
+ {
+  "id": "gidney2025",
+  "url": "https://arxiv.org/abs/2505.15917",
+  "title": "How to factor 2048 bit RSA integers with less than a million noisy qubits",
+  "publisher": "Gidney (arXiv)",
+  "published": "2025-05-21",
+  "kind": "primary",
+  "check": "less than a million noisy qubits"
+ },
+ {
+  "id": "qday-prize",
+  "url": "https://www.coindesk.com/tech/2026/04/24/researcher-wins-1-bitcoin-bounty-for-largest-quantum-attack-on-underlying-tech",
+  "title": "Researcher wins 1 bitcoin bounty for largest quantum attack on underlying tech",
+  "publisher": "CoinDesk",
+  "published": "2026-04-24",
+  "kind": "secondary",
+  "check": "15-bit"
+ },
+ {
+  "id": "p11-worstcase",
+  "url": "https://decrypt.co/365444",
+  "title": "Project Eleven on Q-Day timelines",
+  "publisher": "Decrypt",
+  "published": "2026-04",
+  "kind": "secondary",
+  "check": "2029"
+ },
+ {
+  "id": "google-willow",
+  "url": "https://blog.google/innovation-and-ai/technology/research/quantum-hardware-verifiable-advantage/",
+  "title": "Our quantum hardware: verifiable advantage",
+  "publisher": "Google",
+  "published": "2025-10-22",
+  "kind": "primary",
+  "check": "Willow"
+ },
+ {
+  "id": "google-2032",
+  "url": "https://www.pcgamer.com/hardware/google-says-quantum-computing-will-crack-bitcoin-cryptography-sooner-than-expected-estimating-a-10-percent-chance-of-q-day-by-2032",
+  "title": "Google says quantum computing will crack bitcoin cryptography sooner than expected",
+  "publisher": "PC Gamer",
+  "published": "2026-03-31",
+  "kind": "secondary",
+  "check": "2032"
+ },
+ {
+  "id": "google-2029",
+  "url": "https://www.theblock.co/news/regulation/2026-03-31-google-quantum-computing-earlier-395814",
+  "title": "Google moves its quantum timeline earlier",
+  "publisher": "The Block",
+  "published": "2026-03-31",
+  "kind": "secondary",
+  "check": "2029"
+ },
+ {
+  "id": "ibm-roadmap",
+  "url": "https://www.ibm.com/roadmaps/quantum/",
+  "title": "IBM Quantum roadmap",
+  "publisher": "IBM",
+  "published": "2026",
+  "kind": "primary",
+  "check": "Starling"
+ },
+ {
+  "id": "ibm-uchicago",
+  "url": "https://newsroom.ibm.com/2026-07-30-ibm-and-the-university-of-chicago-demonstrate-quantum-advantage,-establishing-trusted-quantum-computation-on-logical-circuits",
+  "title": "IBM and the University of Chicago demonstrate quantum advantage on logical circuits",
+  "publisher": "IBM Newsroom",
+  "published": "2026-07-30",
+  "kind": "primary",
+  "check": "logical"
+ },
+ {
+  "id": "quantinuum-roadmap",
+  "url": "https://www.quantinuum.com/company/roadmaps",
+  "title": "Quantinuum roadmap",
+  "publisher": "Quantinuum",
+  "published": "2026",
+  "kind": "primary",
+  "check": "Apollo"
+ },
+ {
+  "id": "quantinuum-helios",
+  "url": "https://hpcwire.com/off-the-wire/quantinuum-reports-99-9995-logical-fidelity-on-helios-quantum-computer",
+  "title": "Quantinuum reports 99.9995% logical fidelity on Helios",
+  "publisher": "HPCwire",
+  "published": "2026-10",
+  "kind": "secondary",
+  "check": "Helios"
+ },
+ {
+  "id": "ionq-roadmap",
+  "url": "https://www.ionq.com/roadmap",
+  "title": "IonQ roadmap",
+  "publisher": "IonQ",
+  "published": "2026",
+  "kind": "primary",
+  "check": "logical"
+ },
+ {
+  "id": "gri-2025",
+  "url": "https://globalriskinstitute.org/publication/quantum-threat-timeline-report-2025b/",
+  "title": "Quantum threat timeline report 2025",
+  "publisher": "Global Risk Institute / evolutionQ",
+  "published": "2025",
+  "kind": "primary",
+  "check": "28-49%"
+ },
+ {
+  "id": "ef-8to12",
+  "url": "https://www.analyticsinsight.net/amp/story/news/ethereum-quantum-roadmap-targets-2029-network-upgrades",
+  "title": "Ethereum quantum roadmap targets 2029 network upgrades",
+  "publisher": "Analytics Insight",
+  "published": "2026",
+  "kind": "secondary",
+  "check": "2029"
+ },
+ {
+  "id": "anthropic-lattice",
+  "url": "https://securityaffairs.com/?p=204448",
+  "title": "Anthropic lattice cryptanalysis papers and CIRG review",
+  "publisher": "Security Affairs",
+  "published": "2026-12-01",
+  "kind": "secondary",
+  "check": "lattice"
+ },
+ {
+  "id": "nist-fips",
+  "url": "https://www.nist.gov/news-events/news/2024/08/nist-releases-first-3-finalized-post-quantum-encryption-standards",
+  "title": "NIST releases first 3 finalized post-quantum encryption standards",
+  "publisher": "NIST",
+  "published": "2024-08-13",
+  "kind": "primary",
+  "check": "FIPS 203"
+ },
+ {
+  "id": "fips204",
+  "url": "https://csrc.nist.gov/pubs/fips/204/final",
+  "title": "FIPS 204: Module-Lattice-Based Digital Signature Standard",
+  "publisher": "NIST",
+  "published": "2024-08-13",
+  "kind": "primary",
+  "check": "204"
+ },
+ {
+  "id": "fips205",
+  "url": "https://csrc.nist.gov/pubs/fips/205/final",
+  "title": "FIPS 205: Stateless Hash-Based Digital Signature Standard",
+  "publisher": "NIST",
+  "published": "2024-08-13",
+  "kind": "primary",
+  "check": "205"
+ },
+ {
+  "id": "falcon-spec",
+  "url": "https://falcon-sign.info/",
+  "title": "Falcon: fast-Fourier lattice-based compact signatures over NTRU",
+  "publisher": "Falcon team",
+  "published": "2020",
+  "kind": "primary",
+  "check": "666"
+ },
+ {
+  "id": "nist-ir8547",
+  "url": "https://postquantum.com/security-pqc/nist-ir-8547-final/",
+  "title": "NIST IR 8547 final",
+  "publisher": "PostQuantum.com",
+  "published": "2026-10",
+  "kind": "secondary",
+  "check": "2035"
+ },
+ {
+  "id": "us-deadlines",
+  "url": "https://infosecurity-magazine.com/news/nist-guidance-post-quantum",
+  "title": "NIST guidance on post-quantum deadlines",
+  "publisher": "Infosecurity Magazine",
+  "published": "2026",
+  "kind": "secondary",
+  "check": "2031"
+ },
+ {
+  "id": "ncsc-timelines",
+  "url": "https://www.ncsc.gov.uk/guidance/pqc-migration-timelines",
+  "title": "Timelines for migration to post-quantum cryptography",
+  "publisher": "UK NCSC",
+  "published": "2025-03-20",
+  "kind": "primary",
+  "check": "By 2031"
+ },
+ {
+  "id": "joyce",
+  "url": "https://x.com/mert/status/2128579419837272291",
+  "title": "Rob Joyce on the advisories (LinkedIn screenshot)",
+  "publisher": "mert (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "prince",
+  "url": "https://x.com/eastdakota/status/2128329678633287903",
+  "title": "Do not ignore this",
+  "publisher": "Matthew Prince (X)",
+  "published": "2026-12-02",
+  "kind": "social"
+ },
+ {
+  "id": "bitwise",
+  "url": "https://x.com/Bitwise/status/2128504417733235145",
+  "title": "Client note on AI and cryptography",
+  "publisher": "Bitwise (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "minordissent",
+  "url": "https://x.com/minordissent/status/2128569742290268640",
+  "title": "The most bullish thing in years",
+  "publisher": "Max, @minordissent (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "schroeder",
+  "url": "https://www.apifirst.tech/p/crypto-is-becoming-cypherpunk-again",
+  "title": "Crypto is becoming cypherpunk again",
+  "publisher": "Peter Schroeder, The API Economy",
+  "published": "2026-12-04",
+  "kind": "primary",
+  "check": "cypherpunk"
+ },
+ {
+  "id": "watcherguru-ft",
+  "url": "https://x.com/WatcherGuru/status/2128583383538155956",
+  "title": "FT: findings did not crack RSA-2048",
+  "publisher": "Watcher Guru (X), relaying the FT",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "gate-dec4",
+  "url": "https://www.gate.com/news/detail/gate-crypto-daily-december-4-2026-26059169",
+  "title": "Gate crypto daily, December 4, 2026",
+  "publisher": "Gate",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "3,700"
+ },
+ {
+  "id": "bip340",
+  "url": "https://github.com/bitcoin/bips/blob/master/bip-0340.mediawiki",
+  "title": "BIP-340: Schnorr signatures for secp256k1",
+  "publisher": "bitcoin/bips",
+  "published": "2020-01-19",
+  "kind": "primary",
+  "check": "64-byte"
+ },
+ {
+  "id": "rfc8032",
+  "url": "https://www.rfc-editor.org/rfc/rfc8032",
+  "title": "RFC 8032: Edwards-Curve Digital Signature Algorithm (EdDSA)",
+  "publisher": "IETF",
+  "published": "2017-01",
+  "kind": "primary",
+  "check": "64 octets"
+ },
+ {
+  "id": "ecdsa-wiki",
+  "url": "https://en.bitcoin.it/wiki/Protocol_documentation",
+  "title": "Bitcoin protocol documentation (signature encoding)",
+  "publisher": "Bitcoin Wiki",
+  "published": "live",
+  "kind": "secondary",
+  "check": "DER"
+ },
+ {
+  "id": "coingecko",
+  "url": "https://www.coingecko.com/",
+  "title": "CoinGecko API: simple/price and market_chart",
+  "publisher": "CoinGecko",
+  "published": "live",
+  "kind": "query"
+ }
+]
