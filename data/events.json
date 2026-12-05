@@ -616,5 +616,55 @@
    "ledger-pq"
   ],
   "key": false
+ },
+ {
+  "date": "2026-04-11",
+  "title": "Dogecoin developers test post-quantum proofs on mainnet via OP_RETURN",
+  "entity": "dogecoin",
+  "lane": "crypto",
+  "sources": [
+   "doge-dl"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-04-15",
+  "title": "Justin Sun says TRON will roll out NIST post-quantum signatures",
+  "entity": "tron",
+  "lane": "crypto",
+  "sources": [
+   "tron-plan"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Binance says no customer migration date yet, speeds up internal post-quantum work",
+  "entity": "binance",
+  "lane": "crypto",
+  "sources": [
+   "binance-cn"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "Hyperliquid makes post-quantum its top priority; proposal due Q1 2027",
+  "entity": "hyperliquid",
+  "lane": "crypto",
+  "sources": [
+   "hl-ct"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-04",
+  "title": "OKX offers $10M+ to a proposed industry fund for quantum-resistant upgrades",
+  "entity": "okx",
+  "lane": "crypto",
+  "sources": [
+   "okx-fund"
+  ],
+  "key": false
  }
 ]

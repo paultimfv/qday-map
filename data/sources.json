@@ -886,6 +886,140 @@
   "check": "signature generation"
  },
  {
+  "id": "binance-cn",
+  "url": "https://crypto.news/binance-bitcoin-post-quantum-security/",
+  "title": "Binance says it sees no evidence Bitcoin cryptography has been broken",
+  "publisher": "crypto.news",
+  "published": "2026-12-03",
+  "kind": "secondary",
+  "check": "no date for a custody migration"
+ },
+ {
+  "id": "binance-ct",
+  "url": "https://www.cryptotimes.io/2026/12/03/binance-reviews-cryptographic-risks-as-post-quantum-push-gains-momentum/",
+  "title": "Binance reviews cryptographic risks as post-quantum push gains momentum",
+  "publisher": "The Crypto Times",
+  "published": "2026-12-03",
+  "kind": "secondary",
+  "check": "NIST-approved post-quantum"
+ },
+ {
+  "id": "tether-tp",
+  "url": "https://www.tokenpost.com/news/technology/67991",
+  "title": "Tether CEO says crypto industry is setting post-quantum timelines",
+  "publisher": "TokenPost",
+  "published": "2026-12-03",
+  "kind": "secondary",
+  "check": "no need to panic"
+ },
+ {
+  "id": "tether-cc",
+  "url": "https://coincodex.com/article/96442/bitcoin-faces-no-immediate-ai-or-quantum-threat-says-tether-ceo-paolo-ardoino",
+  "title": "Bitcoin faces no immediate AI or quantum threat, says Tether CEO Paolo Ardoino",
+  "publisher": "CoinCodex",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "strict timelines"
+ },
+ {
+  "id": "tron-plan",
+  "url": "https://www.theblock.co/news/business/2026-04-15-justin-sun-says-tron-launching-post-quantum-upgrade-plan-397572",
+  "title": "Justin Sun says Tron launching post-quantum upgrade plan",
+  "publisher": "The Block",
+  "published": "2026-04-15",
+  "kind": "secondary",
+  "check": "NIST-standard post-quantum signatures"
+ },
+ {
+  "id": "tron-nile",
+  "url": "https://www.cryptotimes.io/2026/10/12/justin-sun-says-tron-is-ready-for-post-quantum-security-on-mainnet/",
+  "title": "Justin Sun says TRON is ready for post-quantum security on mainnet",
+  "publisher": "The Crypto Times",
+  "published": "2026-10-12",
+  "kind": "secondary",
+  "check": "FN-DSA-512 and ML-DSA-44"
+ },
+ {
+  "id": "doge-dl",
+  "url": "https://www.dlnews.com/articles/defi/dogecoin-developers-prepare-for-quantum-threat/",
+  "title": "Dogecoin developers start preparing for threat of quantum computers",
+  "publisher": "DL News",
+  "published": "2026-04-11",
+  "kind": "secondary",
+  "check": "OP_RETURN"
+ },
+ {
+  "id": "hl-ct",
+  "url": "https://cointelegraph.com/news/hyperliquid-post-quantum-technical-proposal-q1-2027",
+  "title": "Hyperliquid's post-quantum technical proposal expected in Q1 2027",
+  "publisher": "Cointelegraph",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "secp256k1"
+ },
+ {
+  "id": "hl-crt",
+  "url": "https://www.cryptotimes.io/2026/12/04/hyperliquid-makes-post-quantum-security-its-top-priority-days-after-nsa-warning/",
+  "title": "Hyperliquid makes post-quantum security its top priority days after NSA warning",
+  "publisher": "The Crypto Times",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "Q1 2027"
+ },
+ {
+  "id": "hedera-gf",
+  "url": "https://genfinity.io/2026/12/03/ai-quantum-threat-which-blockchains-are-post-quantum-ready/",
+  "title": "Where Solana, Hedera, Algorand, Sui and Bitcoin stand on post-quantum security",
+  "publisher": "Genfinity",
+  "published": "2026-12-03",
+  "kind": "secondary",
+  "check": "FN-DSA"
+ },
+ {
+  "id": "aptos-cb",
+  "url": "https://cryptobriefing.com/aptos-aip-137-post-quantum-signatures/",
+  "title": "Aptos accepts AIP-137 to enable post-quantum signatures for accounts",
+  "publisher": "Crypto Briefing",
+  "published": "2026-11-29",
+  "kind": "secondary",
+  "check": "live on Devnet"
+ },
+ {
+  "id": "okx-fund",
+  "url": "https://cryptonews.net/news/defi/33853807/",
+  "title": "OKX offers $10 million or more for proposed quantum fund",
+  "publisher": "The Defiant via Cryptonews",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "$10 million"
+ },
+ {
+  "id": "okx-ct",
+  "url": "https://www.cryptotimes.io/2026/12/03/binance-coinbase-okx-aave-see-no-immediate-quantum-threat-despite-nsas-warning/",
+  "title": "Binance, Coinbase, OKX, Aave see no immediate quantum threat despite NSA's warning",
+  "publisher": "The Crypto Times",
+  "published": "2026-12-03",
+  "kind": "secondary",
+  "check": "ready to work with all blockchain ecosystems"
+ },
+ {
+  "id": "kraken-x",
+  "url": "https://x.com/krakenfx/status/2128536259115020656",
+  "title": "We've been preparing for this",
+  "publisher": "Kraken (X)",
+  "published": "2026-12-03",
+  "kind": "social"
+ },
+ {
+  "id": "metamask-ct",
+  "url": "https://www.cryptotimes.io/2026/12/04/nsa-warning-spurs-bitcoin-ethereum-builders-to-review-crypto-security/",
+  "title": "NSA warning spurs Bitcoin, Ethereum builders to review crypto security",
+  "publisher": "The Crypto Times",
+  "published": "2026-12-04",
+  "kind": "secondary",
+  "check": "MetaMask"
+ },
+ {
   "id": "coingecko",
   "url": "https://www.coingecko.com/",
   "title": "CoinGecko API: simple/price and market_chart",

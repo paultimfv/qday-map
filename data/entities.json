@@ -687,10 +687,10 @@
   "name": "Coinbase",
   "ticker": null,
   "coingecko": null,
-  "category": "Custody",
+  "category": "Exchange",
   "website": "https://www.coinbase.com",
   "stage": 2,
-  "stageNote": "Internal Code Red. Says most custodied BTC already sits on addresses with undisclosed public keys.",
+  "stageNote": "Internal Code Red. Says most custodied BTC already sits on addresses with undisclosed public keys, and has set a development target for signing software that supports several post-quantum schemes.",
   "schemes": [
    "Depends on each chain"
   ],
@@ -715,7 +715,8 @@
   ],
   "sources": [
    "armstrong",
-   "lindell"
+   "lindell",
+   "binance-cn"
   ]
  },
  {
@@ -725,20 +726,25 @@
   "coingecko": "tether",
   "category": "Stablecoin",
   "website": "https://tether.to",
-  "stage": null,
-  "stageNote": "Not yet assessed.",
+  "stage": 1,
+  "stageNote": "No USDT-specific post-quantum plan found. CEO Paolo Ardoino says there is no need to panic and that the industry is working to strict timelines.",
   "schemes": [
    "Depends on each chain"
   ],
-  "exposure": "TBD",
+  "exposure": "USDT inherits the readiness of every chain it is issued on.",
   "pqApproach": [],
-  "migration": "TBD",
+  "migration": "Per chain",
   "migrationNote": "",
   "difficulty": "TBD",
   "difficultyNote": "",
-  "people": [],
+  "people": [
+   "Paolo Ardoino"
+  ],
   "targets": [],
-  "sources": []
+  "sources": [
+   "tether-tp",
+   "tether-cc"
+  ]
  },
  {
   "slug": "tron",
@@ -747,20 +753,28 @@
   "coingecko": "tron",
   "category": "L1",
   "website": "https://tron.network",
-  "stage": null,
-  "stageNote": "Not yet assessed.",
+  "stage": 4,
+  "stageNote": "Post-quantum signatures (FN-DSA-512 and ML-DSA-44) running on the Nile testnet. Justin Sun says mainnet can follow whenever needed; no date set.",
   "schemes": [
    "ECDSA (secp256k1)"
   ],
   "exposure": "TBD",
-  "pqApproach": [],
-  "migration": "TBD",
+  "pqApproach": [
+   "FN-DSA-512 (Falcon)",
+   "ML-DSA-44"
+  ],
+  "migration": "Opt-in",
   "migrationNote": "",
-  "difficulty": "TBD",
-  "difficultyNote": "",
-  "people": [],
+  "difficulty": "Moderate",
+  "difficultyNote": "27 super representatives produce blocks.",
+  "people": [
+   "Justin Sun"
+  ],
   "targets": [],
-  "sources": []
+  "sources": [
+   "tron-nile",
+   "tron-plan"
+  ]
  },
  {
   "slug": "dogecoin",
@@ -769,20 +783,26 @@
   "coingecko": "dogecoin",
   "category": "L1",
   "website": "https://dogecoin.com",
-  "stage": null,
-  "stageNote": "Not yet assessed.",
+  "stage": 2,
+  "stageNote": "Developers are experimenting on mainnet with post-quantum proofs (Falcon-512 and similar) committed through OP_RETURN. Described as an early experimental phase.",
   "schemes": [
    "ECDSA (secp256k1)"
   ],
   "exposure": "TBD",
-  "pqApproach": [],
-  "migration": "TBD",
+  "pqApproach": [
+   "Falcon-512 commitments (experimental)"
+  ],
+  "migration": "Undecided",
   "migrationNote": "",
-  "difficulty": "TBD",
-  "difficultyNote": "",
-  "people": [],
+  "difficulty": "Hard",
+  "difficultyNote": "Bitcoin-style soft fork needed for native support.",
+  "people": [
+   "Ed Tubbs"
+  ],
   "targets": [],
-  "sources": []
+  "sources": [
+   "doge-dl"
+  ]
  },
  {
   "slug": "avalanche",
@@ -989,6 +1009,210 @@
   "sources": [
    "blockstream-hw",
    "presidio"
+  ]
+ },
+ {
+  "ticker": "APT",
+  "coingecko": "aptos",
+  "website": "https://aptosfoundation.org",
+  "schemes": [
+   "Ed25519"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "SLH-DSA-SHA2-128s (AIP-137)"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Addresses don't derive from the key, so accounts add the new key in place.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Feature flag enabled by governance.",
+  "people": [
+   "Alin Tomescu"
+  ],
+  "targets": [],
+  "slug": "aptos",
+  "name": "Aptos",
+  "category": "L1",
+  "stage": 4,
+  "stageNote": "AIP-137 accepted: optional SLH-DSA-SHA2-128s account keys without changing address. Live on devnet only as of late October 2026.",
+  "sources": [
+   "aptos-cb"
+  ]
+ },
+ {
+  "ticker": "HYPE",
+  "coingecko": "hyperliquid",
+  "website": "https://hyperliquid.xyz",
+  "schemes": [
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Undecided",
+  "migrationNote": "Plans to follow whichever post-quantum standards Ethereum and the EVM adopt.",
+  "difficulty": "Moderate",
+  "difficultyNote": "",
+  "people": [],
+  "targets": [
+   {
+    "label": "Technical proposal",
+    "date": "2027-Q1",
+    "sources": [
+     "hl-ct",
+     "hl-crt"
+    ]
+   }
+  ],
+  "slug": "hyperliquid",
+  "name": "Hyperliquid",
+  "category": "L1",
+  "stage": 2,
+  "stageNote": "Made post-quantum migration its top priority on December 4. User and validator signatures use secp256k1; a technical proposal is due in Q1 2027, then testnet and mainnet.",
+  "sources": [
+   "hl-ct",
+   "hl-crt"
+  ]
+ },
+ {
+  "ticker": "HBAR",
+  "coingecko": "hedera-hashgraph",
+  "website": "https://hedera.com",
+  "schemes": [
+   "Ed25519",
+   "ECDSA (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "FN-DSA (Falcon), ML-DSA fallback"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "Governing council approves upgrades.",
+  "people": [
+   "Leemon Baird"
+  ],
+  "targets": [
+   {
+    "label": "Post-quantum user keys",
+    "date": "2027",
+    "sources": [
+     "hedera-gf"
+    ]
+   }
+  ],
+  "slug": "hedera",
+  "name": "Hedera",
+  "category": "L1",
+  "stage": 2,
+  "stageNote": "Co-founder Leemon Baird's plan: post-quantum key exchange for node traffic, then hybrid Ed25519 plus FN-DSA consensus signatures, then a post-quantum user key type in 2027.",
+  "sources": [
+   "hedera-gf"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.binance.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "Its two cold wallets are the largest exposed Bitcoin addresses, about 413,000 BTC (Project Eleven).",
+  "pqApproach": [],
+  "migration": "Custody hardening",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "",
+  "people": [
+   "Yi He"
+  ],
+  "targets": [],
+  "slug": "binance",
+  "name": "Binance",
+  "category": "Exchange",
+  "stage": 2,
+  "stageNote": "Reviewing how its wallets generate, store and use keys and speeding up NIST post-quantum encryption across its systems. No date for moving customer assets.",
+  "sources": [
+   "binance-cn",
+   "binance-ct",
+   "risq-btc"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.kraken.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Custody hardening",
+  "migrationNote": "",
+  "difficulty": "TBD",
+  "difficultyNote": "",
+  "people": [],
+  "targets": [],
+  "slug": "kraken",
+  "name": "Kraken",
+  "category": "Exchange",
+  "stage": 2,
+  "stageNote": "Says it is preparing its own systems and will coordinate upgrades with blockchain foundations.",
+  "sources": [
+   "kraken-x"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.okx.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Custody hardening",
+  "migrationNote": "",
+  "difficulty": "TBD",
+  "difficultyNote": "",
+  "people": [
+   "Star Xu"
+  ],
+  "targets": [],
+  "slug": "okx",
+  "name": "OKX",
+  "category": "Exchange",
+  "stage": 2,
+  "stageNote": "Offered $10 million or more, plus scientists and engineers, to a proposed industry fund for quantum-resistant upgrades. Says its exchange and wallet are ready to support each chain's migration.",
+  "sources": [
+   "okx-fund",
+   "okx-ct"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://metamask.io",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [],
+  "migration": "Depends on Ethereum",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "Needs Ethereum to support post-quantum accounts.",
+  "people": [
+   "Joseph Lubin"
+  ],
+  "targets": [],
+  "slug": "metamask",
+  "name": "MetaMask",
+  "category": "Wallet",
+  "stage": 2,
+  "stageNote": "Auditing its wallet cryptography and coordinating with Ethereum developers. No schedule or algorithms named.",
+  "sources": [
+   "metamask-ct"
   ]
  }
 ]

@@ -5,8 +5,8 @@ Open items, as of Dec 4, 2026. Anything here shows as TBD on the site or is left
 ## Not yet assessed (shown as hollow dots)
 - Tether (USDT), TRON, Dogecoin: no post-quantum statement found yet.
 - Not yet added: Aptos (AIP-137 SLH-DSA accounts on devnet, second-hand only; the AIP page rendered empty), Hedera, Hyperliquid, Stellar, Litecoin, Bitcoin Cash, Chainlink, Monero.
-- Software wallets: MetaMask, Phantom, Rabby and others. No primary post-quantum statement found (only a secondary report of a MetaMask cryptography audit).
-- Exchanges beyond Coinbase: Binance, Kraken, OKX, Bitfinex. Binance and Bitfinex hold the largest exposed BTC addresses per Project Eleven.
+- Phantom, Rabby: no post-quantum statement found.
+- Bitfinex: holds one of the largest exposed BTC addresses (Project Eleven); no post-quantum statement found.
 - BitBox, Coldcard, Keystone hardware wallets.
 - Paxos and Tether plans.
 
@@ -28,3 +28,9 @@ Open items, as of Dec 4, 2026. Anything here shows as TBD on the site or is left
 
 ## Not built yet (needs the RPC → indexer → Neon pipeline)
 - Own exposed-BTC time series, dormant P2PK alerts, Taproot share, address reuse rate, P2MR adoption, Winternitz vault usage on Solana.
+
+## Added Dec 4 (second pass)
+- Tether (stage 1), TRON (4, Nile testnet), Dogecoin (2), Aptos (4, devnet only), Hyperliquid (2), Hedera (2), Binance, Kraken, OKX, MetaMask (all 2).
+- Most of these rest on news coverage, not primary posts. Primary sources still wanted: TRON technical roadmap, Hyperliquid's own post, Leemon Baird's Hedera thread, Aptos AIP-137 text (GitHub path moved), Binance's statement, Lubin's MetaMask comments.
+- Stellar and Litecoin: nothing found.
+- Aptos acceptance date conflicts across reports (Feb 9, April, or late November 2026); the site gives no date.

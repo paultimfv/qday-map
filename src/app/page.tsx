@@ -14,7 +14,7 @@ import {
 const href = (ids: string[]) => (ids[0] ? sourceById[ids[0]]?.url ?? "#" : "#");
 
 export default function Home() {
-  const holders = entities.filter((e) => e.category === "Custody" || e.category === "Wallet");
+  const holders = entities.filter((e) => ["Custody", "Exchange", "Wallet"].includes(e.category));
   const points: MapPoint[] = entities.filter((e) => !holders.includes(e)).map((e) => ({
     slug: e.slug, name: e.name, ticker: e.ticker, stage: e.stage, value: valueAtStake(e), category: e.category,
     stageLabel: e.stage ? `Stage ${e.stage}: ${STAGES[e.stage].name}` : "Not yet assessed", note: e.stageNote,
@@ -254,8 +254,8 @@ export default function Home() {
           </ul>
         </Section>
 
-        <Section id="custody" title="Custodians and wallets"
-          lede={<>Most coins are held through a custodian or a hardware wallet, and neither can sign post-quantum transactions until the chain accepts them. What they can do now: keep public keys hidden, test post-quantum signing, and ship devices that can take new algorithms by update.</>}>
+        <Section id="custody" title="Exchanges, custodians and wallets"
+          lede={<>Most coins are held through an exchange, a custodian or a wallet, and none of them can sign post-quantum transactions until the chain accepts them. What they can do now: keep public keys hidden, test post-quantum signing, and ship devices that can take new algorithms by update.</>}>
           <ul className="border-t border-ink-3">
             {holders.slice().sort((x, y) => (y.stage ?? 0) - (x.stage ?? 0) || x.name.localeCompare(y.name)).map((e) => (
               <li key={e.slug} className="grid gap-x-6 gap-y-1 border-b border-rule py-4 md:grid-cols-[200px_190px_1fr]">
@@ -268,7 +268,7 @@ export default function Home() {
               </li>
             ))}
           </ul>
-          <p className="data mt-3 text-[13px] text-ink-3">For custodians and wallets, stage 4 means post-quantum signing tested or built into products, and stage 5 would mean customer assets protected by post-quantum signatures today. None are there yet.</p>
+          <p className="data mt-3 text-[13px] text-ink-3">For exchanges, custodians and wallets, stage 4 means post-quantum signing tested or built into products, and stage 5 would mean customer assets protected by post-quantum signatures today. None are there yet.</p>
         </Section>
 
         <Section id="cost" title="What a post-quantum signature costs in bytes"
