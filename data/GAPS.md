@@ -5,7 +5,9 @@ Open items, as of Dec 4, 2026. Anything here shows as TBD on the site or is left
 ## Not yet assessed (shown as hollow dots)
 - Tether (USDT), TRON, Dogecoin: no post-quantum statement found yet.
 - Not yet added: Aptos (AIP-137 SLH-DSA accounts on devnet, second-hand only; the AIP page rendered empty), Hedera, Hyperliquid, Stellar, Litecoin, Bitcoin Cash, Chainlink, Monero.
-- Custodians and wallets beyond Coinbase: Fireblocks (PQB, seen only via Espresso's article), BitGo, Anchorage, Ledger, Trezor, major software wallets.
+- Software wallets: MetaMask, Phantom, Rabby and others. No primary post-quantum statement found (only a secondary report of a MetaMask cryptography audit).
+- Exchanges beyond Coinbase: Binance, Kraken, OKX, Bitfinex. Binance and Bitfinex hold the largest exposed BTC addresses per Project Eleven.
+- BitBox, Coldcard, Keystone hardware wallets.
 - Paxos and Tether plans.
 
 ## Sources not re-checked yet
@@ -17,6 +19,7 @@ Open items, as of Dec 4, 2026. Anything here shows as TBD on the site or is left
 - FIPS 204 and 205 landing pages confirm the standards; exact signature sizes are in the PDFs, which weren't parsed automatically.
 
 ## Conflicts recorded on the site
+- Anchorage's strategy page carries a Dec 3, 2026 date in its metadata; news coverage dates the strategy to late July 2026. The site cites the page without a date.
 - Bitcoin exposure: Project Eleven 7.22M (Dec 3, 2026) vs Glassnode 6.04M (May 2026) vs ForkLog-reported Glassnode 6.26M (Oct 2026) vs Presidio 6.5M (Jun 2025) vs Garg 25%+. All shown with dates and methods.
 - Part C of the brief attributes 6.26M / 31.2% to Glassnode (Oct 2026); the source notes attribute 6.26M to Chaincode (May 2025). ForkLog's Oct 9, 2026 article attributes it to Glassnode's co-founder; the Chaincode figure is not on the site.
 - Ethereum timeline: EF says December 2028 target / 2029 deadline (Nov 23); Drake says "PQAI in months" (Dec 3).

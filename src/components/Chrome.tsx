@@ -12,6 +12,7 @@ export function Masthead() {
           <a href="/#race" className="no-underline hover:text-ink">Timeline</a>
           <a href="/#threat" className="no-underline hover:text-ink">Threat</a>
           <a href="/#exposure" className="no-underline hover:text-ink">Exposure</a>
+          <a href="/#custody" className="no-underline hover:text-ink">Custody</a>
           <a href="/#voices" className="no-underline hover:text-ink">Voices</a>
           <a href="/#grid" className="no-underline hover:text-ink">Table</a>
           <Link href="/sources" className="no-underline hover:text-ink">Sources</Link>

@@ -1,6 +1,6 @@
 import Link from "next/link";
 import { Masthead, Footer } from "@/components/Chrome";
-import { Cite, Section, StageLegend, EntityLink } from "@/components/bits";
+import { Cite, Section, StageLegend, EntityLink, StageChip } from "@/components/bits";
 import ReadinessMap, { type MapPoint } from "@/components/ReadinessMap";
 import RaceTimeline from "@/components/RaceTimeline";
 import { FallingEstimates, RoadmapsVsNeed } from "@/components/ThreatCharts";
@@ -14,7 +14,8 @@ import {
 const href = (ids: string[]) => (ids[0] ? sourceById[ids[0]]?.url ?? "#" : "#");
 
 export default function Home() {
-  const points: MapPoint[] = entities.map((e) => ({
+  const holders = entities.filter((e) => e.category === "Custody" || e.category === "Wallet");
+  const points: MapPoint[] = entities.filter((e) => !holders.includes(e)).map((e) => ({
     slug: e.slug, name: e.name, ticker: e.ticker, stage: e.stage, value: valueAtStake(e), category: e.category,
     stageLabel: e.stage ? `Stage ${e.stage}: ${STAGES[e.stage].name}` : "Not yet assessed", note: e.stageNote,
   }));
@@ -72,7 +73,7 @@ export default function Home() {
 
           <div className="mt-10 flex flex-col gap-1 md:flex-row md:items-end md:justify-between">
             <p className="data text-[15px]">
-              {live} of {entities.length} tracked are live on mainnet. {fmtUsd(atRiskValue)} sits on {atRisk.length} assets worth over $10B with no testnet yet.
+              {points.filter((p) => p.stage === 5).length} of {points.length} chains, issuers and protocols are live on mainnet. {fmtUsd(atRiskValue)} sits on {atRisk.length} assets worth over $10B with no testnet yet.
             </p>
             <p className="data text-[13px] text-ink-3">Market values from CoinGecko, {fmtDate(etDate(market.asOf))}. Tap a dot for detail.</p>
           </div>
@@ -251,6 +252,23 @@ export default function Home() {
           <ul className="mt-10 grid gap-6 border-t border-rule pt-8 md:grid-cols-3">
             {exposure.facts.map((f, i) => (<li key={i} className="text-[16px]">{f.text}<Cite ids={f.sources} /></li>))}
           </ul>
+        </Section>
+
+        <Section id="custody" title="Custodians and wallets"
+          lede={<>Most coins are held through a custodian or a hardware wallet, and neither can sign post-quantum transactions until the chain accepts them. What they can do now: keep public keys hidden, test post-quantum signing, and ship devices that can take new algorithms by update.</>}>
+          <ul className="border-t border-ink-3">
+            {holders.slice().sort((x, y) => (y.stage ?? 0) - (x.stage ?? 0) || x.name.localeCompare(y.name)).map((e) => (
+              <li key={e.slug} className="grid gap-x-6 gap-y-1 border-b border-rule py-4 md:grid-cols-[200px_190px_1fr]">
+                <div>
+                  <Link href={`/e/${e.slug}`} className="text-[18px] leading-tight font-semibold no-underline hover:underline">{e.name}</Link>
+                  <span className="data ml-2 text-[13px] text-ink-3">{e.category}</span>
+                </div>
+                <div><StageChip stage={e.stage} long /></div>
+                <p className="measure text-[16px] leading-snug">{e.stageNote}<Cite ids={e.sources} /></p>
+              </li>
+            ))}
+          </ul>
+          <p className="data mt-3 text-[13px] text-ink-3">For custodians and wallets, stage 4 means post-quantum signing tested or built into products, and stage 5 would mean customer assets protected by post-quantum signatures today. None are there yet.</p>
         </Section>
 
         <Section id="cost" title="What a post-quantum signature costs in bytes"

@@ -810,5 +810,185 @@
   "sources": [
    "theblock-chains"
   ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.fireblocks.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "Advises customers not to reuse deposit addresses, so public keys stay hidden until spent.",
+  "pqApproach": [
+   "Hash-based spends under current Bitcoin rules (PQB)"
+  ],
+  "migration": "Opt-in per output",
+  "migrationNote": "Fireblocks still sees a soft fork adding post-quantum signatures as the long-term fix.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Own infrastructure, but customer assets depend on each chain upgrading.",
+  "people": [
+   "Oren Yomtov"
+  ],
+  "targets": [],
+  "slug": "fireblocks",
+  "name": "Fireblocks",
+  "category": "Custody",
+  "stage": 4,
+  "stageNote": "Released Post-Quantum Bitcoin (PQB) on December 1: open-source, quantum-resistant Bitcoin spends under today's rules, at about $3 a spend instead of about $60.",
+  "sources": [
+   "fireblocks-pqb",
+   "fireblocks-bunker"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.bitgo.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "The tools cover reused addresses. Taproot and pay-to-public-key outputs fall outside them.",
+  "pqApproach": [
+   "ML-DSA threshold signing (simulation)"
+  ],
+  "migration": "Custody hardening",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "Threshold versions of post-quantum signatures are still at the research stage.",
+  "people": [
+   "Mike Belshe"
+  ],
+  "targets": [],
+  "slug": "bitgo",
+  "name": "BitGo",
+  "category": "Custody",
+  "stage": 4,
+  "stageNote": "Simulated post-quantum MPC signing with ML-DSA alongside Silence Laboratories (May 2026). Since July its Bitcoin custody has a quantum risk score and a workflow to move funds off addresses with exposed keys.",
+  "sources": [
+   "bitgo-mpc",
+   "bitgo-tools"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.anchorage.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "Says custodied assets are already in a protected posture.",
+  "pqApproach": [
+   "SQIsign research",
+   "Post-Quantum Turnstile (zero-knowledge key transition)"
+  ],
+  "migration": "Custody hardening",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "",
+  "people": [],
+  "targets": [],
+  "slug": "anchorage",
+  "name": "Anchorage Digital",
+  "category": "Custody",
+  "stage": 3,
+  "stageNote": "Published a post-quantum strategy: quantum-resistant TLS on internal systems, HSMs that can swap algorithms, and research including the Post-Quantum Turnstile and an open-source SQIsign library. Tells clients no immediate action is required.",
+  "sources": [
+   "anchorage-pq"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://www.ledger.com",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "Depends on each chain. Ledger says users don't need to move funds or buy a new device today.",
+  "pqApproach": [
+   "ML-DSA (experimental SDK)",
+   "Hybrid classical plus post-quantum signing (2027 roadmap)"
+  ],
+  "migration": "Firmware updates",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "Can sign post-quantum transactions only once each chain accepts them.",
+  "people": [
+   "Charles Guillemet"
+  ],
+  "targets": [
+   {
+    "label": "Hardware, Secure Channel and hybrid schemes roadmap",
+    "date": "2027",
+    "sources": [
+     "ledger-pq"
+    ]
+   }
+  ],
+  "slug": "ledger",
+  "name": "Ledger",
+  "category": "Wallet",
+  "stage": 4,
+  "stageNote": "Added ML-KEM and ML-DSA to its SDK as experimental tools in June 2026; devices take new algorithms through signed updates. A 2027 roadmap covers hardware, its Secure Channel and hybrid schemes.",
+  "sources": [
+   "ledger-pq"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://trezor.io",
+  "schemes": [
+   "Depends on each chain"
+  ],
+  "exposure": "Depends on each chain.",
+  "pqApproach": [
+   "SLH-DSA-128 (firmware)",
+   "ML-DSA-44 (attestation)"
+  ],
+  "migration": "Firmware updates",
+  "migrationNote": "",
+  "difficulty": "Moderate",
+  "difficultyNote": "Can sign post-quantum transactions only once each chain accepts them.",
+  "people": [],
+  "targets": [],
+  "slug": "trezor",
+  "name": "Trezor",
+  "category": "Wallet",
+  "stage": 4,
+  "stageNote": "Trezor Safe 7 checks firmware with SLH-DSA-128 and attests devices with ML-DSA-44. Trezor says this does not yet protect funds: blockchains must upgrade first.",
+  "sources": [
+   "trezor-faq",
+   "trezor-qr"
+  ]
+ },
+ {
+  "ticker": null,
+  "coingecko": null,
+  "website": "https://blockstream.com",
+  "schemes": [
+   "ECDSA and Schnorr (secp256k1)"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "SHRINCS (hash-based)"
+  ],
+  "migration": "Depends on Bitcoin",
+  "migrationNote": "",
+  "difficulty": "Hard",
+  "difficultyNote": "Bitcoin itself needs a soft fork.",
+  "people": [
+   "Adam Back",
+   "Jonas Nick"
+  ],
+  "targets": [],
+  "slug": "blockstream",
+  "name": "Blockstream",
+  "category": "Wallet",
+  "stage": 4,
+  "stageNote": "Deployed a SHRINCS verifier on the Liquid sidechain (March 2026) and showed hardware wallets can produce hash-based post-quantum signatures, taking up to a couple of minutes each.",
+  "sources": [
+   "blockstream-hw",
+   "presidio"
+  ]
  }
 ]

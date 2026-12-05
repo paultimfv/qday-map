@@ -805,6 +805,87 @@
   "check": "DER"
  },
  {
+  "id": "fireblocks-pqb",
+  "url": "https://decrypt.co/384288/fireblocks-quantum-safe-bitcoin-fix-needs-no-network-upgrade",
+  "title": "Fireblocks pitches a quantum-safe Bitcoin fix that needs no network upgrade",
+  "publisher": "Decrypt",
+  "published": "2026-12-01",
+  "kind": "secondary",
+  "check": "Oren Yomtov"
+ },
+ {
+  "id": "fireblocks-bunker",
+  "url": "https://www.fireblocks.com/blog/bitcoin-bunker-mode-public-key-exposure",
+  "title": "Bitcoin \"Bunker Mode\" and what it actually protects",
+  "publisher": "Fireblocks",
+  "published": "2026-10-08",
+  "kind": "primary",
+  "check": "reuse addresses"
+ },
+ {
+  "id": "bitgo-mpc",
+  "url": "https://crypto.news/bitgo-tests-quantum-safe-mpc-wallet-signing-with-silence-labs/",
+  "title": "BitGo tests quantum-safe MPC wallet signing with Silence Labs",
+  "publisher": "crypto.news",
+  "published": "2026-05-27",
+  "kind": "secondary",
+  "check": "ML-DSA"
+ },
+ {
+  "id": "bitgo-tools",
+  "url": "https://www.tftc.io/bitgo-quantum-risk-controls-bitcoin-custody",
+  "title": "BitGo launches quantum-risk tools for Bitcoin custody",
+  "publisher": "TFTC",
+  "published": "2026-07-09",
+  "kind": "secondary",
+  "check": "Quantum Risk Score"
+ },
+ {
+  "id": "anchorage-pq",
+  "url": "https://www.anchorage.com/insights/anchorage-digital-outlines-industry-leading-post-quantum-compute-preparedness-strategy",
+  "title": "Anchorage Digital outlines its post-quantum compute preparedness strategy",
+  "publisher": "Anchorage Digital",
+  "published": "2026",
+  "kind": "primary",
+  "check": "Post-Quantum Turnstile"
+ },
+ {
+  "id": "ledger-pq",
+  "url": "https://www.ledger.com/blog-preparing-post-quantum-cryptography",
+  "title": "What Ledger is doing to prepare for post-quantum cryptography",
+  "publisher": "Ledger",
+  "published": "2026-12-03",
+  "kind": "primary",
+  "check": "ML-DSA"
+ },
+ {
+  "id": "trezor-qr",
+  "url": "https://trezor.io/guides/trezor-devices/trezor-fundamentals/what-does-quantum-ready-mean",
+  "title": "What does quantum-ready mean?",
+  "publisher": "Trezor",
+  "published": "2026",
+  "kind": "primary",
+  "check": "does not protect your assets"
+ },
+ {
+  "id": "trezor-faq",
+  "url": "https://trezor.io/guides/trezor-devices/trezor-safe-7/trezor-safe-7-faqs",
+  "title": "Trezor Safe 7 FAQs",
+  "publisher": "Trezor",
+  "published": "2026",
+  "kind": "primary",
+  "check": "ML-DSA-44"
+ },
+ {
+  "id": "blockstream-hw",
+  "url": "https://blog.blockstream.com/hardware-wallets-post-quantum-signatures",
+  "title": "Are hardware wallets ready to produce post-quantum signatures?",
+  "publisher": "Blockstream",
+  "published": "2026",
+  "kind": "primary",
+  "check": "signature generation"
+ },
+ {
   "id": "coingecko",
   "url": "https://www.coingecko.com/",
   "title": "CoinGecko API: simple/price and market_chart",

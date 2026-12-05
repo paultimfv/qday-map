@@ -556,5 +556,65 @@
   "future": true,
   "key": true,
   "short": "ECC disallowed"
+ },
+ {
+  "date": "2026-03",
+  "title": "Blockstream deploys a SHRINCS post-quantum verifier on Liquid",
+  "entity": "blockstream",
+  "lane": "crypto",
+  "sources": [
+   "presidio"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-05",
+  "title": "BitGo and Silence Laboratories simulate post-quantum MPC signing with ML-DSA",
+  "entity": "bitgo",
+  "lane": "crypto",
+  "sources": [
+   "bitgo-mpc"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-06",
+  "title": "Ledger adds ML-KEM and ML-DSA to its SDK as experimental tools",
+  "entity": "ledger",
+  "lane": "crypto",
+  "sources": [
+   "ledger-pq"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-07-09",
+  "title": "BitGo adds a quantum risk score and exposed-address workflow to Bitcoin custody",
+  "entity": "bitgo",
+  "lane": "crypto",
+  "sources": [
+   "bitgo-tools"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-01",
+  "title": "Fireblocks releases Post-Quantum Bitcoin, cutting a quantum-safe spend to about $3",
+  "entity": "fireblocks",
+  "lane": "crypto",
+  "sources": [
+   "fireblocks-pqb"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-03",
+  "title": "Ledger publishes its post-quantum plan: no need to move funds, 2027 hardware roadmap",
+  "entity": "ledger",
+  "lane": "crypto",
+  "sources": [
+   "ledger-pq"
+  ],
+  "key": false
  }
 ]
