@@ -99,8 +99,7 @@
   "entity": "bitcoin",
   "lane": "crypto",
   "sources": [
-   "bip360",
-   "bip360-news"
+   "bip360"
   ],
   "key": false
  },
@@ -238,11 +237,12 @@
  },
  {
   "date": "2026-11-30",
-  "title": "Anthropic papers describe a theoretical quantum attack on lattice math; reviewers call its cost impractical",
+  "title": "Anthropic publishes a quantum algorithm for lattice problems; its authors and outside experts say it is not practical",
   "entity": null,
   "lane": "threat",
   "sources": [
-   "anthropic-lattice"
+   "anthropic-lattice",
+   "anthropic-joint"
   ],
   "key": false
  },
@@ -402,16 +402,6 @@
   "key": false
  },
  {
-  "date": "2026-12-04",
-  "title": "Coins dormant about 17.5 years move 3,700 BTC",
-  "entity": "bitcoin",
-  "lane": "crypto",
-  "sources": [
-   "gate-dec4"
-  ],
-  "key": false
- },
- {
   "date": "2027-01-17",
   "title": "Starknet L1 testnet (45 days after announcement)",
   "entity": "starknet",
@@ -510,7 +500,7 @@
  },
  {
   "date": "2030-12-31",
-  "title": "NIST: 112-bit and 128-bit ECC signatures deprecated after 2030",
+  "title": "NIST IR 8547: ECDSA and EdDSA deprecated after 2030",
   "entity": null,
   "lane": "policy",
   "sources": [
@@ -599,7 +589,7 @@
  },
  {
   "date": "2026-12-01",
-  "title": "Fireblocks releases Post-Quantum Bitcoin, cutting a quantum-safe spend to about $3",
+  "title": "Fireblocks releases Post-Quantum Bitcoin: quantum-resistant spends with no fork",
   "entity": "fireblocks",
   "lane": "crypto",
   "sources": [
@@ -628,8 +618,8 @@
   "key": false
  },
  {
-  "date": "2026-04-15",
-  "title": "Justin Sun says TRON will roll out NIST post-quantum signatures",
+  "date": "2026-07-01",
+  "title": "TIP-899 opens: Falcon-512 and ML-DSA-44 for TRON, deployed on Nile testnet",
   "entity": "tron",
   "lane": "crypto",
   "sources": [
@@ -638,12 +628,13 @@
   "key": false
  },
  {
-  "date": "2026-12-03",
-  "title": "Binance says no customer migration date yet, speeds up internal post-quantum work",
+  "date": "2026-12-05",
+  "title": "Binance starts moving BTC cold wallets to unexposed addresses; $10M+ post-quantum program",
   "entity": "binance",
   "lane": "crypto",
   "sources": [
-   "binance-cn"
+   "binance-cn",
+   "binance-ct"
   ],
   "key": false
  },

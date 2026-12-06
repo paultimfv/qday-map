@@ -29,8 +29,11 @@ Open items, as of Dec 4, 2026. Anything here shows as TBD on the site or is left
 ## Not built yet (needs the RPC → indexer → Neon pipeline)
 - Own exposed-BTC time series, dormant P2PK alerts, Taproot share, address reuse rate, P2MR adoption, Winternitz vault usage on Solana.
 
-## Added Dec 4 (second pass)
-- Tether (stage 1), TRON (4, Nile testnet), Dogecoin (2), Aptos (4, devnet only), Hyperliquid (2), Hedera (2), Binance, Kraken, OKX, MetaMask (all 2).
-- Most of these rest on news coverage, not primary posts. Primary sources still wanted: TRON technical roadmap, Hyperliquid's own post, Leemon Baird's Hedera thread, Aptos AIP-137 text (GitHub path moved), Binance's statement, Lubin's MetaMask comments.
-- Stellar and Litecoin: nothing found.
-- Aptos acceptance date conflicts across reports (Feb 9, April, or late November 2026); the site gives no date.
+## Sourcing rule (Dec 6)
+- Every source is now official (the project's or company's own site, repo, proposal or executive's account) or read directly from a chain. No news sites.
+- Read onchain: Aptos feature flag 107 (SLH-DSA) per network; TRON Nile chain parameters getAllowFnDsa512 / getAllowMlDsa44.
+- Removed because no official source exists: a "Google: 10% chance of Q-Day by 2032" estimate (it traces to Justin Drake via news coverage), a "3,700 dormant BTC moved" event (totals vary; needs an onchain query), Project Eleven "worst case 2029" (its report says baseline 2033, range 2030 to 2042).
+- Corrected: the 6.26M exposed BTC figure is Project Eleven's (2025), cited by Chaincode Labs, not Glassnode.
+- Still third-party analysis of onchain data: exposed-supply figures (Project Eleven Risq list, Glassnode, Presidio). Replace with our own node and indexer counts when that pipeline is built.
+- Tether: no Tether statement on post-quantum found; cited Ardoino's own 2025 post.
+- X posts (28) are official accounts but need a browser to re-check.

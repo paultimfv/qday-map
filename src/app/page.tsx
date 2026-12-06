@@ -172,8 +172,8 @@ export default function Home() {
             <div>
               <h3 className="text-[20px] font-medium">The AI side</h3>
               <p className="mt-3 text-[16px]">
-                Anthropic&rsquo;s November 30 papers describe a theoretical quantum attack on lattice math; reviewers judged it far too costly to
-                use.<Cite ids={["anthropic-lattice"]} /> The finding behind the NSA warning is a different one and has not been published.
+                Anthropic&rsquo;s November 30 papers give a quantum algorithm for lattice problems; its authors and an independent analysis say it is not
+                practical.<Cite ids={["anthropic-lattice", "anthropic-joint"]} /> The finding behind the NSA warning is a different one and has not been published.
                 <Cite ids={["nsa-release", "valsorda"]} />
               </p>
             </div>

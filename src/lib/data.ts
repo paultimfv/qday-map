@@ -39,7 +39,7 @@ export const exposure = exposureJson;
 export const unknowns = unknownsJson as Array<{ q: string; positions: { side: string; who: string; sources: string[] }[]; settles: string }>;
 export const market = marketJson as { asOf: string; source: string; chartSource: string; market: Record<string, { price: number; marketCap: number; supply: number; asOf: string }>; btcSeries: { t: string; v: number }[] };
 
-export const DATA_AS_OF = "2026-12-04";
+export const DATA_AS_OF = "2026-12-06";
 
 export const STAGES: Record<Stage, { name: string; short: string }> = {
   1: { name: "No public plan", short: "No plan" },

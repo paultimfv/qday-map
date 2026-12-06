@@ -10,7 +10,7 @@ const LANES = [
   { key: "threat", label: "Quantum hardware and attack estimates" },
   { key: "policy", label: "Standards and government deadlines" },
 ];
-const TODAY = 2026 + (338 / 365);
+const TODAY = 2026 + (340 / 365);
 
 function toYear(d: string) {
   const [y, m = "7", day = "15"] = d.split("-");
