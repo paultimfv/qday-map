@@ -1202,5 +1202,327 @@
   "value": 0.051527,
   "date": "2026-12-06T16:54:08.944Z",
   "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "bitcoin",
+  "value": 950222008252,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "bitcoin",
+  "value": 47221,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "ethereum",
+  "value": 175922522430,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "ethereum",
+  "value": 1438.82,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "solana",
+  "value": 35322156457,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "solana",
+  "value": 59.48,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "zcash",
+  "value": 13053734045,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "zcash",
+  "value": 763.8,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "near",
+  "value": 3848974473,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "near",
+  "value": 2.93,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "algorand",
+  "value": 1006208705,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "algorand",
+  "value": 0.11093,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "sui",
+  "value": 2468030956,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "sui",
+  "value": 0.593333,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "xrp-ledger",
+  "value": 50101672038,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "xrp-ledger",
+  "value": 0.788782,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "cardano",
+  "value": 4833783315,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "cardano",
+  "value": 0.12856,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "qrl",
+  "value": 123259994,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "qrl",
+  "value": 1.57,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "ton",
+  "value": 2275792367,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "ton",
+  "value": 0.783243,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "bnb-chain",
+  "value": 59046303973,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "bnb-chain",
+  "value": 449,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "polygon",
+  "value": 650401610,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "polygon",
+  "value": 0.060983,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "starknet",
+  "value": 455823017,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "starknet",
+  "value": 0.05763,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "stacks",
+  "value": 402975116,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "stacks",
+  "value": 0.213422,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "circle",
+  "value": 69319998207,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "circle",
+  "value": 0.999756,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "tether",
+  "value": 171784482860,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "tether",
+  "value": 0.999389,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "tron",
+  "value": 25264140931,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "tron",
+  "value": 0.265749,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "dogecoin",
+  "value": 7606330227,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "dogecoin",
+  "value": 0.04843125,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "avalanche",
+  "value": 2506278881,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "avalanche",
+  "value": 5.61,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "aptos",
+  "value": 317916845,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "aptos",
+  "value": 0.357268,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "hyperliquid",
+  "value": 13892164858,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "hyperliquid",
+  "value": 58.46,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "market_cap_usd",
+  "entity": "hedera",
+  "value": 2163647171,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
+ },
+ {
+  "metric": "price_usd",
+  "entity": "hedera",
+  "value": 0.04882913,
+  "date": "2026-12-08T02:42:36.130Z",
+  "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph"
  }
 ]
