@@ -451,16 +451,16 @@
   "short": "SOL, NEAR PQ consensus"
  },
  {
-  "date": "2028-12-01",
-  "title": "Ethereum target set at Devcon",
+  "date": "2027-03-31",
+  "title": "Ethereum Hegotá on mainnet (Foundation-backed target)",
   "entity": "ethereum",
   "lane": "crypto",
   "sources": [
-   "ef-pqai0"
+   "ef-pqai2"
   ],
   "future": true,
   "key": true,
-  "short": "Ethereum target"
+  "short": "Ethereum Hegotá"
  },
  {
   "date": "2029-06-01",
