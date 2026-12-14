@@ -657,5 +657,69 @@
    "okx-fund"
   ],
   "key": false
+ },
+ {
+  "date": "2026-12-06",
+  "title": "Ethereum Foundation: treat the BN254 curve as insecure, even against classical attacks",
+  "short": "BN254 warning",
+  "entity": "ethereum",
+  "lane": "threat",
+  "sources": [
+   "ef-bn254"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-07",
+  "title": "Ten Bitcoin developers post a design: SHRINCS signatures, optional P-521",
+  "short": "Bitcoin design",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "btc-design"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-08",
+  "title": "Ethereum Foundation goes to \"war mode\", backs post-quantum Hegotá on mainnet in Q1 2027",
+  "short": "EF war mode",
+  "entity": "ethereum",
+  "lane": "crypto",
+  "sources": [
+   "ef-pqai2"
+  ],
+  "key": true
+ },
+ {
+  "date": "2026-12-09",
+  "title": "Sui turns on ML-DSA-65 signatures on mainnet",
+  "short": "Sui live",
+  "entity": "sui",
+  "lane": "crypto",
+  "sources": [
+   "sui-mainnet"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-09",
+  "title": "83 organizations sign a Blockchain Association letter committing to publish post-quantum roadmaps",
+  "entity": null,
+  "lane": "policy",
+  "sources": [
+   "ba-letter"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-10",
+  "title": "SHRINCS signature BIP opened as a draft",
+  "entity": "bitcoin",
+  "lane": "crypto",
+  "sources": [
+   "bips-pr2407"
+  ],
+  "key": false
  }
 ]

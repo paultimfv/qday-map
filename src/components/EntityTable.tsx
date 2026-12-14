@@ -5,7 +5,7 @@ import Link from "next/link";
 export type Row = {
   slug: string; name: string; category: string; stage: number | null; stageShort: string; approach: string;
   migration: string; difficulty: string; value: number | null; valueLabel: string; next: string; nextDate: string; nextHref: string | null;
-  stageHref: string | null; verified: string;
+  stageHref: string | null; verified: string; keys: string; rotate: string;
 };
 type Key = "name" | "category" | "stage" | "value" | "nextDate";
 
@@ -40,14 +40,15 @@ export default function EntityTable({ rows, categories }: { rows: Row[]; categor
         ))}
       </div>
       <div className="-mx-5 overflow-x-auto px-5 md:mx-0 md:px-0">
-        <table className="data w-full min-w-[980px] border-collapse text-[14px]">
+        <table className="data w-full min-w-[1080px] border-collapse text-[14px]">
           <thead className="border-b border-ink-3 text-[13px] text-ink-2">
             <tr>
               <H k="name">Name</H>
               <H k="category">Type</H>
               <H k="stage">Readiness</H>
               <th scope="col" className="py-2 pr-4 text-left font-medium">Post-quantum approach</th>
-              <th scope="col" className="py-2 pr-4 text-left font-medium">Migration</th>
+              <th scope="col" className="py-2 pr-4 text-left font-medium">Keys exposed</th>
+              <th scope="col" className="py-2 pr-4 text-left font-medium">Change keys in place</th>
               <H k="value" className="text-right">At stake</H>
               <H k="nextDate">Next target</H>
               <th scope="col" className="py-2 text-left font-medium">Checked</th>
@@ -67,7 +68,8 @@ export default function EntityTable({ rows, categories }: { rows: Row[]; categor
                   ) : <span className="text-ink-3">TBD</span>}
                 </td>
                 <td className="max-w-[260px] py-2.5 pr-4">{r.approach || <span className="text-ink-3">TBD</span>}</td>
-                <td className="py-2.5 pr-4 text-ink-2">{r.migration}</td>
+                <td className="py-2.5 pr-4 text-ink-2">{r.keys || <span className="text-ink-3">{r.category === "L1" || r.category === "L2" ? "TBD" : "n/a"}</span>}</td>
+                <td className="py-2.5 pr-4 text-ink-2">{r.rotate || <span className="text-ink-3">{r.category === "L1" || r.category === "L2" ? "TBD" : "n/a"}</span>}</td>
                 <td className="py-2.5 pr-4 text-right">{r.valueLabel === "TBD" ? <span className="text-ink-3">n/a</span> : r.valueLabel}</td>
                 <td className="py-2.5 pr-4">
                   {r.next ? (r.nextHref ? <a href={r.nextHref} target="_blank" rel="noreferrer" className="no-underline hover:underline">{r.next}</a> : r.next) : <span className="text-ink-3">None published</span>}

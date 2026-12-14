@@ -612,8 +612,8 @@
  },
  {
   "id": "ef-8to12",
-  "url": "https://pq.ethereum.org/",
-  "title": "Post-Quantum Ethereum",
+  "url": "https://pq.ethereum.org/faq/",
+  "title": "FAQ",
   "publisher": "Ethereum Foundation",
   "published": "2026",
   "kind": "primary",
@@ -626,7 +626,7 @@
   "publisher": "arXiv (Riedinger)",
   "published": "2026-12",
   "kind": "primary",
-  "check": "not practical"
+  "check": "does not impact the practical security"
  },
  {
   "id": "nist-fips",
@@ -979,5 +979,140 @@
   "publisher": "CoinGecko",
   "published": "live",
   "kind": "query"
+ },
+ {
+  "id": "bip341",
+  "url": "https://github.com/bitcoin/bips/blob/master/bip-0341.mediawiki",
+  "title": "BIP-341: Taproot, SegWit version 1 spending rules",
+  "publisher": "bitcoin/bips",
+  "published": "2020-01-19",
+  "kind": "primary",
+  "check": "Taproot"
+ },
+ {
+  "id": "bip141",
+  "url": "https://github.com/bitcoin/bips/blob/master/bip-0141.mediawiki",
+  "title": "BIP-141: Segregated Witness (consensus layer)",
+  "publisher": "bitcoin/bips",
+  "published": "2015-12-21",
+  "kind": "primary",
+  "check": "HASH160"
+ },
+ {
+  "id": "bip347",
+  "url": "https://github.com/bitcoin/bips/blob/master/bip-0347.mediawiki",
+  "title": "BIP-347: OP_CAT in Tapscript",
+  "publisher": "bitcoin/bips",
+  "published": "2026-03-01",
+  "kind": "primary",
+  "check": "OP_CAT"
+ },
+ {
+  "id": "bips-pr2395",
+  "url": "https://github.com/bitcoin/bips/pull/2395",
+  "title": "bips PR #2395: P2MR with post-quantum signatures (open)",
+  "publisher": "bitcoin/bips",
+  "published": "2026-12-05",
+  "kind": "primary",
+  "check": "Extends BIP 360"
+ },
+ {
+  "id": "bips-pr2398",
+  "url": "https://github.com/bitcoin/bips/pull/2398",
+  "title": "bips PR #2398: P2MR ML-DSA-65 transaction authorization (open)",
+  "publisher": "bitcoin/bips",
+  "published": "2026-12-06",
+  "kind": "primary",
+  "check": "depends on BIP 360"
+ },
+ {
+  "id": "pqb-repo",
+  "url": "https://github.com/fireblocks-labs/pqb",
+  "title": "fireblocks-labs/pqb: post-quantum Bitcoin transactions under today's consensus rules",
+  "publisher": "Fireblocks Labs",
+  "published": "2026-12",
+  "kind": "primary",
+  "check": "unaudited research code"
+ },
+ {
+  "id": "qsb-repo",
+  "url": "https://github.com/avihu28/Quantum-Safe-Bitcoin-Transactions",
+  "title": "Quantum Safe Bitcoin (QSB) transactions",
+  "publisher": "Avihu Levy (GitHub)",
+  "published": "2026",
+  "kind": "primary",
+  "check": "work in progress"
+ },
+ {
+  "id": "colliderscript",
+  "url": "https://eprint.iacr.org/2024/1802",
+  "title": "ColliderScript: Covenants in Bitcoin via 160-bit hash collisions",
+  "publisher": "IACR ePrint (Heilman, Kolobov, Levy, Poelstra)",
+  "published": "2024-11-15",
+  "kind": "primary",
+  "check": "Each spend of our covenant costs"
+ },
+ {
+  "id": "hbs-bitcoin",
+  "url": "https://eprint.iacr.org/2025/2203",
+  "title": "Hash-based signature schemes for Bitcoin",
+  "publisher": "IACR ePrint (Kudinov, Nick)",
+  "published": "2025-12-08",
+  "kind": "primary",
+  "check": "post-quantum alternative for Bitcoin"
+ },
+ {
+  "id": "ef-pqai2",
+  "url": "https://blog.ethereum.org/2026/12/08/pqai-2",
+  "title": "PQAI #2: Cryptographic War Mode",
+  "publisher": "Ethereum Foundation",
+  "published": "2026-12-08",
+  "kind": "primary",
+  "check": "the EF is in war mode"
+ },
+ {
+  "id": "ef-bn254",
+  "url": "https://blog.ethereum.org/2026/12/06/bn254-security-warning",
+  "title": "A security warning about the BN254 curve",
+  "publisher": "Ethereum Foundation (Drake, Sanso)",
+  "published": "2026-12-06",
+  "kind": "primary",
+  "check": "BN254 should now be treated as insecure"
+ },
+ {
+  "id": "sui-mainnet",
+  "url": "https://www.sui.io/blog/post-quantum-signatures-mainnet",
+  "title": "Sui Releases Post-Quantum Plans and Signature Support on Sui Mainnet",
+  "publisher": "Sui Foundation",
+  "published": "2026-12-09",
+  "kind": "primary",
+  "check": "are now live on Sui Mainnet"
+ },
+ {
+  "id": "ba-letter",
+  "url": "https://www.theblockchainassociation.org/posts/digital-asset-organizations-commit-to-post-quantum-security-in-joint-industry-letter",
+  "title": "Digital Asset Organizations Commit to Post-Quantum Security in Joint Industry Letter",
+  "publisher": "Blockchain Association",
+  "published": "2026-12-09",
+  "kind": "primary",
+  "check": "signed by 83 organizations"
+ },
+ {
+  "id": "btc-design",
+  "url": "https://delvingbitcoin.org/t/design-for-a-bitcoin-cryptography-upgrade/3338",
+  "title": "Design for a Bitcoin cryptography upgrade",
+  "publisher": "Delving Bitcoin (Poinsot and nine developers)",
+  "published": "2026-12-07",
+  "kind": "primary",
+  "check": "SHRINCS as a cornerstone"
+ },
+ {
+  "id": "bips-pr2407",
+  "url": "https://github.com/bitcoin/bips/pull/2407",
+  "title": "BIP draft: SHRINCS: a hash-based semi-stateful signature scheme",
+  "publisher": "bitcoin/bips (GitHub)",
+  "published": "2026-12-10",
+  "kind": "primary",
+  "check": "SHRINCS"
  }
 ]

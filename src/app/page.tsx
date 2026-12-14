@@ -8,7 +8,7 @@ import MarketChart from "@/components/MarketChart";
 import EntityTable, { type Row } from "@/components/EntityTable";
 import {
   entities, entityBySlug, events, voices, estimates, resources, hardware, signatures, exposure, unknowns, market,
-  STAGES, sourceById, valueAtStake, fmtUsd, fmtDate, fmtNum, etDate, lastVerified, nextTarget, categories, type Stage,
+  STAGES, sourceById, valueAtStake, fmtUsd, fmtDate, fmtNum, etDate, lastVerified, nextTarget, categories, type Stage, EXPOSURE_LABEL, ROTATION_LABEL,
 } from "@/lib/data";
 
 const href = (ids: string[]) => (ids[0] ? sourceById[ids[0]]?.url ?? "#" : "#");
@@ -44,7 +44,8 @@ export default function Home() {
       slug: e.slug, name: e.name, category: e.category, stage: e.stage, stageShort: e.stage ? STAGES[e.stage as Stage].short : "TBD",
       approach: e.pqApproach.join("; "), migration: e.migration, difficulty: e.difficulty, value: v, valueLabel: fmtUsd(v),
       next: nt ? `${nt.label}, ${fmtDate(nt.date)}` : "", nextDate: nt?.date ?? "", nextHref: nt ? href(nt.sources) : null,
-      stageHref: e.sources[0] ? href(e.sources) : null, verified: lv ? fmtDate(lv) : e.sources.length ? "Social posts only" : "TBD",
+      stageHref: e.sources[0] ? href(e.sources) : null,
+      keys: e.keyExposure ? EXPOSURE_LABEL[e.keyExposure.level] : "", rotate: e.rotation ? ROTATION_LABEL[e.rotation.level] : "", verified: lv ? fmtDate(lv) : e.sources.length ? "Social posts only" : "TBD",
     };
   });
 
@@ -87,7 +88,7 @@ export default function Home() {
         <section id="changed" className="scroll-mt-16 grid gap-12 border-t border-rule py-12 md:grid-cols-[minmax(0,5fr)_minmax(0,6fr)] md:py-16">
           <div>
             <h2 className="text-[28px] leading-tight font-medium tracking-[-0.01em] md:text-[34px]">What changed</h2>
-            <p className="mt-2 text-ink-2">Since November 27, newest first.</p>
+            <p className="mt-2 text-ink-2">Since November 27.</p>
             <ol className="mt-6 space-y-0">
               {recent.map((e, i) => (
                 <li key={i} className="grid grid-cols-[64px_1fr] gap-3 border-b border-rule py-3 text-[16px] leading-snug">
@@ -102,7 +103,6 @@ export default function Home() {
           </div>
           <div>
             <h2 className="text-[28px] leading-tight font-medium tracking-[-0.01em] md:text-[34px]">What nobody knows yet</h2>
-            <p className="mt-2 text-ink-2">The open questions, who holds each position, and what would settle it.</p>
             <div className="mt-6">
               {unknowns.map((u, i) => (
                 <details key={i} className="group border-b border-rule py-3" open={i === 0}>
@@ -126,12 +126,12 @@ export default function Home() {
         </section>
 
         <Section id="race" title="The race, 2010 to 2039"
-          lede={<>Crypto milestones, quantum and attack milestones, and government deadlines on one clock, with each Q-Day estimate drawn below. Filled dots happened; open dots are targets.</>}>
+          lede={<>Filled dots happened; open dots are targets.</>}>
           <RaceTimeline events={tlEvents} estimates={tlEstimates} />
         </Section>
 
-        <Section id="threat" title="The bar is falling and the roadmaps are rising"
-          lede={<>Each new estimate needs fewer qubits to break the elliptic curves behind Bitcoin and Ethereum. Hardware roadmaps aim at the same range by the end of the decade. Targets are company plans, not delivered machines.</>}>
+        <Section id="threat" title="Qubits needed vs qubits planned"
+          lede={<>Each new estimate needs fewer qubits to break the elliptic curves behind Bitcoin and Ethereum. Roadmap targets are company plans, not delivered machines.</>}>
           <div className="grid gap-12 md:grid-cols-2 [&>*]:min-w-0">
             <div>
               <h3 className="text-[20px] font-medium">Physical qubits needed to break a key</h3>
@@ -307,7 +307,7 @@ export default function Home() {
         </Section>
 
         <Section id="voices" title="Who’s saying what"
-          lede={<>Where the loudest voices sit, from &ldquo;act now&rdquo; to &ldquo;the alarm is overdone&rdquo;. Views are paraphrased; each links to the original.</>}>
+          lede={<>Paraphrased; each links to the original.</>}>
           <div className="grid gap-px overflow-hidden rounded-[4px] border border-rule bg-rule md:grid-cols-5">
             {[1, 2, 3, 4, 5].map((s) => (
               <div key={s} className="bg-paper p-4">
@@ -333,17 +333,17 @@ export default function Home() {
         </Section>
 
         <Section id="market" title="How the market took it"
-          lede={<>Bitcoin over the last 60 days, with this wave&rsquo;s news marked. Price moves have many causes; the marks show timing only.</>}>
+          lede={<>Bitcoin, last 60 days. Marks show timing only.</>}>
           <MarketChart series={market.btcSeries} marks={[
             { date: "2026-11-30", label: "Lattice papers" },
             { date: "2026-12-02", label: "NSA advisory" },
             { date: "2026-12-03", label: "Code Red, dev letter" },
+            { date: "2026-12-08", label: "EF war mode" },
           ]} />
           <p className="data mt-2 text-[13px] text-ink-3">Daily close, CoinGecko<Cite ids={["coingecko"]} /></p>
         </Section>
 
-        <Section id="grid" title="Every entity, side by side"
-          lede={<>Sort by any column. Each stage links to its main source; the full source list is on each entity&rsquo;s page.</>}>
+        <Section id="grid" title="All entities">
           <EntityTable rows={rows} categories={categories} />
         </Section>
       </main>

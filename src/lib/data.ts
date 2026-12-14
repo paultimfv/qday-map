@@ -15,11 +15,18 @@ export type Stage = 1 | 2 | 3 | 4 | 5;
 export type Source = { id: string; url: string; title: string; publisher: string; published: string; kind: "primary" | "secondary" | "social" | "query"; check?: string };
 export type Check = { status: string; checked: string | null; http?: number; note?: string; phrase?: string };
 export type Target = { label: string; date: string; sources: string[] };
+export type Fact<L extends string> = { level: L; note: string; sources: string[] };
+export type PlanItem = { label: string; status: string; note: string; sources: string[] };
+export const EXPOSURE_LABEL = { always: "Always", "after-spend": "After first spend", "by-type": "Depends on address type", none: "No curve keys" } as const;
+export const ROTATION_LABEL = { yes: "Yes, in place", partly: "Partly", no: "No, funds must move" } as const;
+export const USABLE_LABEL = { native: "Yes, by default", "opt-in": "Yes, opt-in", experimental: "Experimental only", none: "No" } as const;
 export type Entity = {
   slug: string; name: string; ticker: string | null; coingecko: string | null; category: string; website: string;
   stage: Stage | null; stageNote: string; schemes: string[]; exposure: string; pqApproach: string[];
   migration: string; migrationNote: string; difficulty: string; difficultyNote: string;
   people: string[]; targets: Target[]; sources: string[];
+  keyExposure?: Fact<keyof typeof EXPOSURE_LABEL>; rotation?: Fact<keyof typeof ROTATION_LABEL>; usable?: Fact<keyof typeof USABLE_LABEL>;
+  plan?: PlanItem[];
 };
 export type Event = { date: string; title: string; entity: string | null; lane: "crypto" | "threat" | "policy"; sources: string[]; future?: boolean; key?: boolean; short?: string };
 export type Voice = { person: string; affiliation: string; stance: number; view: string; date: string; sources: string[]; disclosure?: string };
@@ -27,7 +34,7 @@ export type Voice = { person: string; affiliation: string; stance: number; view:
 export const sources = sourcesJson as Source[];
 export const sourceById = Object.fromEntries(sources.map((s) => [s.id, s])) as Record<string, Source>;
 export const checks = checksJson as Record<string, Check>;
-export const entities = entitiesJson as Entity[];
+export const entities = entitiesJson as unknown as Entity[];
 export const entityBySlug = Object.fromEntries(entities.map((e) => [e.slug, e])) as Record<string, Entity>;
 export const events = (eventsJson as Event[]).slice().sort((a, b) => a.date.localeCompare(b.date));
 export const voices = voicesJson as Voice[];
@@ -39,7 +46,7 @@ export const exposure = exposureJson;
 export const unknowns = unknownsJson as Array<{ q: string; positions: { side: string; who: string; sources: string[] }[]; settles: string }>;
 export const market = marketJson as { asOf: string; source: string; chartSource: string; market: Record<string, { price: number; marketCap: number; supply: number; asOf: string }>; btcSeries: { t: string; v: number }[] };
 
-export const DATA_AS_OF = "2026-12-06";
+export const DATA_AS_OF = "2026-12-14";
 
 export const STAGES: Record<Stage, { name: string; short: string }> = {
   1: { name: "No public plan", short: "No plan" },

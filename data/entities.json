@@ -7,15 +7,15 @@
   "category": "L1",
   "website": "https://bitcoin.org",
   "stage": 3,
-  "stageNote": "BIP-360 merged as a draft; nine developers plan a full proposal set by end of January 2027. Nothing activated.",
+  "stageNote": "Ten developers posted a concrete design on Dec 7; the SHRINCS signature BIP was opened as a draft on Dec 10. Nothing merged or activated.",
   "schemes": [
    "ECDSA (secp256k1)",
    "Schnorr (secp256k1)"
   ],
   "exposure": "P2PK, bare multisig and Taproot outputs show the public key on receipt; every other type shows it once an address is spent from. Project Eleven counts 7.22M BTC in addresses with a visible key.",
   "pqApproach": [
-   "Hash-based (SHRINCS / SHRIMPS) leading",
-   "New output type (BIP-360 P2MR)"
+   "Hash-based SHRINCS, with an optional P-521 curve",
+   "New Merkle-root output type (like BIP-360 P2MR)"
   ],
   "migration": "Undecided",
   "migrationNote": "Opt-in new output types are likely. BIP-361 would freeze unmigrated coins; Galaxy calls consensus on that unlikely.",
@@ -39,13 +39,85 @@
    }
   ],
   "sources": [
+   "btc-design",
+   "bips-pr2407",
    "corallo",
    "bip360",
    "bip361",
    "presidio",
    "risq-btc",
    "glassnode",
-   "galaxy-thorn"
+   "galaxy-thorn",
+   "bip141",
+   "bip341",
+   "pqb-repo",
+   "qsb-repo",
+   "bip347",
+   "colliderscript",
+   "hbs-bitcoin",
+   "bips-pr2395",
+   "bips-pr2398"
+  ],
+  "keyExposure": {
+   "level": "by-type",
+   "note": "Most addresses (P2PKH, P2WPKH) commit to a HASH160 of the key, which only appears when the output is spent. P2PK, bare multisig and Taproot outputs carry the key itself from the moment they receive coins. Project Eleven counts 7.22M BTC in outputs whose key is already visible.",
+   "sources": [
+    "bip141",
+    "bip341",
+    "risq-btc"
+   ]
+  },
+  "rotation": {
+   "level": "no",
+   "note": "Keys are tied to outputs. Moving to a new key means sending the coins to a new address, and coins whose owners are gone can never do that.",
+   "sources": [
+    "bip361"
+   ]
+  },
+  "usable": {
+   "level": "experimental",
+   "note": "No mainnet output type requires a post-quantum signature. Two research schemes lock coins behind hash-based checks under today's rules, with no soft fork: Fireblocks' PQB (about $3 of GPU time per spend) and QSB ($75–150, needs direct submission to miners). Both are unaudited prototypes. Native Lamport or Winternitz checks would need OP_CAT (BIP-347), which is not active. The 2024 ColliderScript design cost ~2^86 hash queries per spend.",
+   "sources": [
+    "pqb-repo",
+    "qsb-repo",
+    "bip347",
+    "colliderscript"
+   ]
+  },
+  "plan": [
+   {
+    "label": "Developer design",
+    "status": "Posted Dec 7",
+    "note": "Ten developers propose an output type committing to a tree of scripts. PQC leaves sign with SHRINCS (optionally combined with P-521 and secp256k1); ECC leaves use P-521 and can be switched off by a later soft fork.",
+    "sources": [
+     "btc-design"
+    ]
+   },
+   {
+    "label": "BIP-360, Pay-to-Merkle-Root (P2MR)",
+    "status": "Draft v0.12.1",
+    "note": "New output type with the Taproot key path removed, so no public key sits on-chain until spend. No activation mechanism.",
+    "sources": [
+     "bip360"
+    ]
+   },
+   {
+    "label": "BIP-361, legacy signature sunset",
+    "status": "Draft",
+    "note": "Phase A (~3 years after activation) blocks sends to vulnerable addresses; Phase B (2 years later) limits ECDSA/Schnorr spends to coins that can prove ownership through a quantum-safe rescue path. The BIP says no such rescue is believed possible for P2PK.",
+    "sources": [
+     "bip361"
+    ]
+   },
+   {
+    "label": "SHRINCS signature BIP",
+    "status": "Draft PR, Dec 10",
+    "note": "Hash-based signature that relies only on SHA-256. Open for review in the BIPs repo; not merged.",
+    "sources": [
+     "bips-pr2407",
+     "hbs-bitcoin"
+    ]
+   }
   ]
  },
  {
@@ -56,7 +128,7 @@
   "category": "L1",
   "website": "https://pq.ethereum.org",
   "stage": 4,
-  "stageNote": "Fork-by-fork roadmap published; a post-quantum consensus devnet is running. EIP-8141 and EIP-8530 are drafts.",
+  "stageNote": "The Foundation went into \"war mode\" on Dec 8 and backs shipping Hegotá to mainnet in Q1 2027, which covers user transactions. A plan for validators is due on All Core Devs. Post-quantum devnets are running. The earlier target was December 2028.",
   "schemes": [
    "ECDSA (secp256k1) for accounts",
    "BLS12-381 for validators"
@@ -69,7 +141,7 @@
   "migration": "Opt-in (accounts), forced (validators)",
   "migrationNote": "EIP-8141 lets accounts switch schemes in place. Under EIP-8530, validators that don't register post-quantum keys are exited at the fork.",
   "difficulty": "Hard",
-  "difficultyNote": "Needs several hard forks, but the Foundation and client teams have a public roadmap.",
+  "difficultyNote": "Needs a hard fork for users and another for validators; the Foundation has made it every team's top priority.",
   "people": [
    "Justin Drake",
    "Vitalik Buterin",
@@ -77,28 +149,43 @@
   ],
   "targets": [
    {
-    "label": "Target set at Devcon",
-    "date": "2028-12",
+    "label": "Hegotá on mainnet (user transactions)",
+    "date": "2027-Q1",
     "sources": [
-     "ef-pqai0"
+     "ef-pqai2"
     ]
    },
    {
-    "label": "EF internal deadline",
-    "date": "2029",
+    "label": "Ethereum post-quantum",
+    "date": "2027-H1",
     "sources": [
-     "ef-pqai0"
+     "pq-eth"
     ]
    }
   ],
   "sources": [
+   "ef-pqai2",
    "pq-eth",
    "ef-pqai0",
    "eip8141",
    "eip8530",
    "risq-eth",
    "drake"
-  ]
+  ],
+  "keyExposure": {
+   "level": "after-spend",
+   "note": "An account's address is a hash of its key; the key appears with the first transaction it sends. Project Eleven counts 88.97M ETH (27.23%) in accounts that have shown their key.",
+   "sources": [
+    "risq-eth"
+   ]
+  },
+  "rotation": {
+   "level": "no",
+   "note": "A regular account's key is fixed to its address today. EIP-8141 would let accounts switch schemes in place.",
+   "sources": [
+    "eip8141"
+   ]
+  }
  },
  {
   "slug": "solana",
@@ -146,7 +233,21 @@
    "solana-pq",
    "anza-pq",
    "pantera"
-  ]
+  ],
+  "keyExposure": {
+   "level": "always",
+   "note": "The address is the Ed25519 public key.",
+   "sources": [
+    "solana-pq"
+   ]
+  },
+  "rotation": {
+   "level": "no",
+   "note": "Key and address are the same thing. Backup post-quantum keys that keep the address are planned, not live.",
+   "sources": [
+    "solana-pq"
+   ]
+  }
  },
  {
   "slug": "zcash",
@@ -180,7 +281,21 @@
    "zip2005",
    "zcash-amber",
    "zcash-bonsai"
-  ]
+  ],
+  "keyExposure": {
+   "level": "by-type",
+   "note": "Transparent addresses behave like Bitcoin's; shielded pools use other curves.",
+   "sources": [
+    "zcash-amber"
+   ]
+  },
+  "rotation": {
+   "level": "no",
+   "note": "Funds must move; Amber (draft) adds a proof-of-ownership recovery path.",
+   "sources": [
+    "zcash-amber"
+   ]
+  }
  },
  {
   "slug": "near",
@@ -217,7 +332,28 @@
   ],
   "sources": [
    "near-roadmap"
-  ]
+  ],
+  "keyExposure": {
+   "level": "always",
+   "note": "Account keys are public on-chain; accounts without an ML-DSA key stay exposed.",
+   "sources": [
+    "near-roadmap"
+   ]
+  },
+  "rotation": {
+   "level": "yes",
+   "note": "Accounts add or remove access keys without moving funds.",
+   "sources": [
+    "near-roadmap"
+   ]
+  },
+  "usable": {
+   "level": "opt-in",
+   "note": "ML-DSA-65 access keys work on mainnet for accounts that add one.",
+   "sources": [
+    "near-roadmap"
+   ]
+  }
  },
  {
   "slug": "algorand",
@@ -244,7 +380,14 @@
   "targets": [],
   "sources": [
    "algorand-v5"
-  ]
+  ],
+  "usable": {
+   "level": "opt-in",
+   "note": "Falcon accounts are live; users opt in by moving to one.",
+   "sources": [
+    "algorand-v5"
+   ]
+  }
  },
  {
   "slug": "sui",
@@ -253,8 +396,8 @@
   "coingecko": "sui",
   "category": "L1",
   "website": "https://sui.io",
-  "stage": 4,
-  "stageNote": "ML-DSA-65 native accounts live on testnet.",
+  "stage": 5,
+  "stageNote": "ML-DSA-65 signatures live on mainnet since Dec 9, opt-in. Accounts switch keys without changing address or moving funds.",
   "schemes": [
    "Ed25519",
    "secp256k1",
@@ -272,13 +415,6 @@
   "people": [],
   "targets": [
    {
-    "label": "Mainnet account authentication",
-    "date": "2027-Q1",
-    "sources": [
-     "sui-pq"
-    ]
-   },
-   {
     "label": "SLH-DSA vaults",
     "date": "2027-H1",
     "sources": [
@@ -287,8 +423,23 @@
    }
   ],
   "sources": [
+   "sui-mainnet",
    "sui-pq"
-  ]
+  ],
+  "rotation": {
+   "level": "yes",
+   "note": "Address aliases let an account switch to an ML-DSA-65 key; address, assets and recovery phrase stay the same.",
+   "sources": [
+    "sui-mainnet"
+   ]
+  },
+  "usable": {
+   "level": "opt-in",
+   "note": "Live on mainnet Dec 9 for teams that manage their own keys; Slush wallet support to follow. Signatures are about 3.3 KB.",
+   "sources": [
+    "sui-mainnet"
+   ]
+  }
  },
  {
   "slug": "xrp-ledger",
@@ -382,7 +533,21 @@
   "targets": [],
   "sources": [
    "qrl-weekly"
-  ]
+  ],
+  "keyExposure": {
+   "level": "none",
+   "note": "Signatures are hash-based (XMSS); no elliptic-curve keys.",
+   "sources": [
+    "qrl-weekly"
+   ]
+  },
+  "usable": {
+   "level": "native",
+   "note": "Post-quantum since launch.",
+   "sources": [
+    "qrl-weekly"
+   ]
+  }
  },
  {
   "slug": "ton",
@@ -478,7 +643,21 @@
   ],
   "sources": [
    "polygon"
-  ]
+  ],
+  "keyExposure": {
+   "level": "after-spend",
+   "note": "Same account model as Ethereum.",
+   "sources": [
+    "polygon"
+   ]
+  },
+  "rotation": {
+   "level": "partly",
+   "note": "Smart accounts (ERC-4337, EIP-7702) can switch to new verifiers; regular accounts cannot.",
+   "sources": [
+    "polygon"
+   ]
+  }
  },
  {
   "slug": "starknet",
@@ -678,7 +857,14 @@
   "targets": [],
   "sources": [
    "cosmos-pq"
-  ]
+  ],
+  "rotation": {
+   "level": "no",
+   "note": "No in-place migration for user accounts; funds move to new keys.",
+   "sources": [
+    "cosmos-pq"
+   ]
+  }
  },
  {
   "slug": "coinbase",
@@ -1032,7 +1218,14 @@
   "sources": [
    "aptos-aip",
    "aptos-cb"
-  ]
+  ],
+  "rotation": {
+   "level": "yes",
+   "note": "Addresses don't derive from the key, so accounts swap keys in place.",
+   "sources": [
+    "aptos-aip"
+   ]
+  }
  },
  {
   "ticker": "HYPE",

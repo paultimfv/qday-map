@@ -3,7 +3,7 @@ import Link from "next/link";
 import type { Metadata } from "next";
 import { Masthead, Footer } from "@/components/Chrome";
 import { Cite, StageChip } from "@/components/bits";
-import { entities, entityBySlug, events, sourceById, checks, STAGES, valueAtStake, fmtUsd, fmtDate, lastVerified, market, etDate, type Stage } from "@/lib/data";
+import { entities, entityBySlug, events, sourceById, checks, STAGES, valueAtStake, fmtUsd, fmtDate, lastVerified, market, etDate, type Stage, type Fact, EXPOSURE_LABEL, ROTATION_LABEL, USABLE_LABEL } from "@/lib/data";
 
 export function generateStaticParams() {
   return entities.map((e) => ({ slug: e.slug }));
@@ -25,6 +25,16 @@ function Row({ k, children }: { k: string; children: React.ReactNode }) {
     </div>
   );
 }
+
+function FactRow<L extends string>({ k, f, labels }: { k: string; f?: Fact<L>; labels: Record<L, string> }) {
+  return (
+    <Row k={k}>
+      {f ? <><span className="font-medium">{labels[f.level]}</span><Cite ids={f.sources} /><span className="block text-[15px] text-ink-2">{f.note}</span></> : <span className="text-ink-3">TBD</span>}
+    </Row>
+  );
+}
+
+const CHAIN = new Set(["L1", "L2"]);
 
 const STATUS: Record<string, string> = {
   ok: "Re-checked: page loads and states it", manual: "Re-checked by hand", reachable: "Page loads (live dashboard)", live: "Live query",
@@ -77,8 +87,20 @@ export default async function EntityPage({ params }: PageProps<"/e/[slug]">) {
             <Row k="Readiness"><StageChip stage={e.stage} long /><Cite ids={e.sources.slice(0, 3)} /></Row>
             <Row k="Value at stake">{v != null ? <>{fmtUsd(v)} <span className="data text-[14px] text-ink-2">market value of {e.ticker}, {fmtDate(etDate(market.asOf))}</span><Cite ids={["coingecko"]} /></> : <span className="text-ink-3">No token value tracked</span>}</Row>
             <Row k="Signatures today">{e.schemes.join(", ") || tbd}</Row>
-            <Row k="Exposure">{e.exposure === "TBD" ? tbd : e.exposure}</Row>
+            {!e.keyExposure && <Row k="Exposure">{e.exposure === "TBD" ? tbd : e.exposure}</Row>}
+            {CHAIN.has(e.category) && <>
+              <FactRow k="Public keys exposed" f={e.keyExposure} labels={EXPOSURE_LABEL} />
+              <FactRow k="Change keys in place" f={e.rotation} labels={ROTATION_LABEL} />
+              <FactRow k="Post-quantum usable today" f={e.usable} labels={USABLE_LABEL} />
+            </>}
             <Row k="Post-quantum approach">{e.pqApproach.length ? e.pqApproach.join("; ") : tbd}</Row>
+            {e.plan?.length ? (
+              <Row k="Proposals">
+                <ul className="space-y-2.5">{e.plan.map((p) => (
+                  <li key={p.label}><span className="font-medium">{p.label}</span> <span className="data text-[13px] text-ink-2">{p.status}</span><Cite ids={p.sources} /><span className="block text-[15px] text-ink-2">{p.note}</span></li>
+                ))}</ul>
+              </Row>
+            ) : null}
             <Row k="Migration model">{e.migration}{e.migrationNote && <span className="block text-[15px] text-ink-2">{e.migrationNote}</span>}</Row>
             <Row k="Who has to agree">{e.difficulty}{e.difficultyNote && <span className="block text-[15px] text-ink-2">{e.difficultyNote}</span>}</Row>
             <Row k="People driving it">{e.people.length ? e.people.join(", ") : tbd}</Row>
