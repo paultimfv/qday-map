@@ -7,7 +7,7 @@
   "category": "L1",
   "website": "https://bitcoin.org",
   "stage": 3,
-  "stageNote": "Ten developers posted a concrete design on Dec 7; the SHRINCS signature BIP was opened as a draft on Dec 10. Nothing merged or activated.",
+  "stageNote": "Ten developers posted a concrete design on Dec 7; the SHRINCS signature scheme is open as draft BIP 363 since Dec 10. Nothing merged or activated.",
   "schemes": [
    "ECDSA (secp256k1)",
    "Schnorr (secp256k1)"
@@ -128,7 +128,7 @@
   "category": "L1",
   "website": "https://pq.ethereum.org",
   "stage": 4,
-  "stageNote": "The Foundation went into \"war mode\" on Dec 8 and backs shipping Hegotá to mainnet in Q1 2027, which covers user transactions. A plan for validators is due on All Core Devs. Post-quantum devnets are running. The earlier target was December 2028.",
+  "stageNote": "The Foundation went into \"war mode\" on Dec 8 and backs shipping Hegotá to mainnet in Q1 2027, which covers user transactions. The first joint Hegotá devnet launched Dec 14. A plan for validators is due on All Core Devs. The earlier target was December 2028.",
   "schemes": [
    "ECDSA (secp256k1) for accounts",
    "BLS12-381 for validators"
@@ -170,7 +170,8 @@
    "eip8141",
    "eip8530",
    "risq-eth",
-   "drake"
+   "drake",
+   "pq-plan"
   ],
   "keyExposure": {
    "level": "after-spend",
@@ -1213,9 +1214,11 @@
   "slug": "aptos",
   "name": "Aptos",
   "category": "L1",
-  "stage": 4,
-  "stageNote": "AIP-137 adds optional SLH-DSA-SHA2-128s account keys without changing address. Onchain today the feature (flag 107) is on for devnet only, off on testnet and mainnet.",
+  "stage": 5,
+  "stageNote": "SLH-DSA-SHA2-128s account keys live on mainnet since Dec 21 (AIP-137, passed by tokenholder vote), opt-in. Accounts switch keys without changing address.",
   "sources": [
+   "aptos-gov",
+   "aptos-flag",
    "aptos-aip",
    "aptos-cb"
   ],
@@ -1224,6 +1227,14 @@
    "note": "Addresses don't derive from the key, so accounts swap keys in place.",
    "sources": [
     "aptos-aip"
+   ]
+  },
+  "usable": {
+   "level": "opt-in",
+   "note": "Feature flag 107 is on for mainnet. Users opt in with one key-rotation transaction. Signatures are 7,856 bytes.",
+   "sources": [
+    "aptos-flag",
+    "aptos-gov"
    ]
   }
  },
@@ -1399,5 +1410,108 @@
   "sources": [
    "metamask-ct"
   ]
+ },
+ {
+  "slug": "canton",
+  "name": "Canton",
+  "ticker": "CC",
+  "coingecko": "canton-network",
+  "category": "L1",
+  "website": "https://www.canton.network",
+  "stage": 5,
+  "stageNote": "ML-DSA-65 signing keys live on MainNet since Dec 19, opt-in, after an emergency network upgrade. Switching existing wallets and validators comes in Q1 2027.",
+  "schemes": [
+   "Ed25519",
+   "ECDSA"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA-65 signing keys for nodes, wallets and parties",
+   "ML-DSA-87 and SLH-DSA in H1 2027"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "New post-quantum keys now; existing wallets and validators can switch from Q1 2027.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Upgrades are coordinated by the super validators; nodes that don't upgrade halt.",
+  "people": [],
+  "targets": [
+   {
+    "label": "Existing wallets and validators can switch keys",
+    "date": "2027-Q1",
+    "sources": [
+     "canton-pr"
+    ]
+   },
+   {
+    "label": "Full post-quantum algorithm set on MainNet",
+    "date": "2027-07",
+    "sources": [
+     "canton-fdn"
+    ]
+   }
+  ],
+  "sources": [
+   "canton-pr",
+   "canton-fdn"
+  ],
+  "usable": {
+   "level": "opt-in",
+   "note": "ML-DSA-65 keys for nodes, wallets and parties, live on MainNet Dec 19.",
+   "sources": [
+    "canton-fdn",
+    "canton-pr"
+   ]
+  }
+ },
+ {
+  "slug": "stellar",
+  "name": "Stellar",
+  "ticker": "XLM",
+  "coingecko": "stellar",
+  "category": "L1",
+  "website": "https://stellar.org",
+  "stage": 5,
+  "stageNote": "Soroban contract accounts can verify ML-DSA signatures on mainnet since Protocol 30 (CAP-87, November). Post-quantum signers for every classic account are proposed for Q1 2027.",
+  "schemes": [
+   "Ed25519"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA in Soroban contract accounts (CAP-87)",
+   "Post-quantum signers for classic accounts",
+   "Retire Ed25519"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Contract accounts can use ML-DSA now; classic accounts wait for stage 2.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Protocol upgrades by validator vote.",
+  "people": [],
+  "targets": [
+   {
+    "label": "Post-quantum signers for classic accounts",
+    "date": "2027-Q1",
+    "sources": [
+     "stellar-pq"
+    ]
+   },
+   {
+    "label": "Ed25519 retirement readiness",
+    "date": "2027-Q2",
+    "sources": [
+     "stellar-pq"
+    ]
+   }
+  ],
+  "sources": [
+   "stellar-pq",
+   "cap-87"
+  ],
+  "usable": {
+   "level": "opt-in",
+   "note": "Only Soroban smart-contract accounts; ordinary accounts can't use it yet.",
+   "sources": [
+    "stellar-pq"
+   ]
+  }
  }
 ]

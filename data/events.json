@@ -714,11 +714,56 @@
  },
  {
   "date": "2026-12-10",
-  "title": "SHRINCS signature BIP opened as a draft",
+  "title": "SHRINCS signature scheme opened as draft BIP 363",
   "entity": "bitcoin",
   "lane": "crypto",
   "sources": [
    "bips-pr2407"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-14",
+  "title": "First joint Hegotá devnet launches",
+  "entity": "ethereum",
+  "lane": "crypto",
+  "sources": [
+   "pq-plan"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-19",
+  "title": "Canton turns on ML-DSA-65 signing keys on MainNet",
+  "short": "Canton live",
+  "entity": "canton",
+  "lane": "crypto",
+  "sources": [
+   "canton-pr",
+   "canton-fdn"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-21",
+  "title": "Aptos turns on SLH-DSA account keys on mainnet after a tokenholder vote",
+  "short": "Aptos live",
+  "entity": "aptos",
+  "lane": "crypto",
+  "sources": [
+   "aptos-gov",
+   "aptos-flag"
+  ],
+  "key": true
+ },
+ {
+  "date": "2026-11",
+  "title": "Stellar Protocol 30: ML-DSA verification for Soroban contract accounts",
+  "entity": "stellar",
+  "lane": "crypto",
+  "sources": [
+   "stellar-pq",
+   "cap-87"
   ],
   "key": false
  }

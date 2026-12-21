@@ -47,7 +47,6 @@ export default function Home() {
   const secTotal = secured.reduce((a, x) => a + x.v, 0);
   const secLow = secured.reduce((a, x) => a + (x.share ?? 0) * x.v, 0);
   const secHigh = secured.reduce((a, x) => a + (x.share ?? 1) * x.v, 0);
-  const pctFmt = (n: number) => (n === 0 ? "0%" : n < 0.001 ? "<0.1%" : `${(n * 100).toFixed(1)}%`);
   const optIn = secured.filter((x) => x.share === null);
   const STANCE = ["", "Act now", "Urgent", "Measured", "Calm", "Skeptical of the alarm"];
 
@@ -145,9 +144,9 @@ export default function Home() {
           <div className="grid gap-12 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] [&>*]:min-w-0">
             <div>
               <p className="data text-[13px] text-ink-2">Share of {fmtUsd(secTotal)} across {secured.length} chains</p>
-              <p className="mt-1 text-[56px] leading-none font-medium tracking-[-0.03em]">{secHigh / secTotal < 0.01 ? `<${Math.ceil((secHigh / secTotal) * 1000) / 10}%` : pctFmt(secHigh / secTotal)}</p>
+              <p className="mt-1 text-[56px] leading-none font-medium tracking-[-0.03em]">{`<${(Math.floor((secHigh / secTotal) * 1000) + 1) / 10}%`}</p>
               <p className="measure mt-4 text-[16px]">
-                At least {fmtUsd(secLow)} (QRL, post-quantum since launch) and at most {fmtUsd(secHigh)}, if every coin on {optIn.map((x) => x.e.name).join(", ").replace(/, ([^,]*)$/, " and $1")} had moved to its opt-in post-quantum account. None of the three publishes how many have.
+                At least {fmtUsd(secLow)} (QRL, post-quantum since launch) and at most {fmtUsd(secHigh)}, if every coin on {optIn.map((x) => x.e.name).join(", ").replace(/, ([^,]*)$/, " and $1")} had moved to its opt-in post-quantum account. None of them publishes how many have.
               </p>
               <p className="measure mt-4 text-[16px] text-ink-2">
                 The other {fmtUsd(secTotal - secHigh)} has no post-quantum signature it can use on mainnet. Stages count the feature; this counts the coins.

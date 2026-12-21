@@ -1114,5 +1114,65 @@
   "published": "2026-12-10",
   "kind": "primary",
   "check": "SHRINCS"
+ },
+ {
+  "id": "aptos-gov",
+  "url": "https://governance.aptosfoundation.org/",
+  "title": "Enable SLH-DSA-SHA2-128s Signatures (AIP-137)",
+  "publisher": "Aptos Foundation",
+  "published": "2026-12-21",
+  "kind": "primary"
+ },
+ {
+  "id": "aptos-flag",
+  "url": "https://api.mainnet.aptoslabs.com/v1/accounts/0x1/resource/0x1::features::Features",
+  "title": "Aptos mainnet feature flags (flag 107, SLH-DSA, on)",
+  "publisher": "Aptos mainnet",
+  "published": "live",
+  "kind": "query"
+ },
+ {
+  "id": "canton-pr",
+  "url": "https://www.canton.network/canton-network-press-releases/canton-network-fast-tracks-its-first-post-quantum-upgrade",
+  "title": "Canton Network fast-tracks its first post-quantum upgrade",
+  "publisher": "Canton Network",
+  "published": "2026-12-19",
+  "kind": "primary",
+  "check": "Fast-Tracks Its First Post-Quantum Upgrade"
+ },
+ {
+  "id": "canton-fdn",
+  "url": "https://canton.foundation/accelerating-canton-networks-post-quantum-roadmap-ml-dsa-activation-in-december-2026/",
+  "title": "Accelerating Canton Network's post-quantum roadmap: ML-DSA activation in December 2026",
+  "publisher": "Canton Foundation",
+  "published": "2026-12-08",
+  "kind": "primary",
+  "check": "Full-stack PQC on MainNet by July 2027"
+ },
+ {
+  "id": "stellar-pq",
+  "url": "https://stellar.org/blog/foundation-news/stellars-quantum-preparedness-update",
+  "title": "Stellar's quantum preparedness update",
+  "publisher": "Stellar Development Foundation",
+  "published": "2026-12-04",
+  "kind": "primary",
+  "check": "Stage 1, live on Mainnet"
+ },
+ {
+  "id": "cap-87",
+  "url": "https://github.com/stellar/stellar-protocol/blob/master/core/cap-0087.md",
+  "title": "CAP-87: ML-DSA signature verification",
+  "publisher": "Stellar",
+  "published": "2026",
+  "kind": "primary"
+ },
+ {
+  "id": "pq-plan",
+  "url": "https://pq.ethereum.org/plan/",
+  "title": "Post-quantum Ethereum: the plan",
+  "publisher": "Ethereum Foundation",
+  "published": "2026-12-20",
+  "kind": "primary",
+  "check": "first joint consensus and execution devnet for Hegot"
  }
 ]
