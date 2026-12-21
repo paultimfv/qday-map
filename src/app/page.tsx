@@ -34,6 +34,21 @@ export default function Home() {
   const maxBtc = 7.5e6;
   const schnorr = 64;
   const maxSig = Math.max(...signatures.map((s) => s.sig));
+  // Share of each chain's native value that sits under a post-quantum signature today.
+  // No post-quantum signature on mainnet → 0. Post-quantum from launch → all of it. Opt-in → somewhere in between, not published.
+  const secured = entities
+    .filter((e) => ["L1", "L2"].includes(e.category) && valueAtStake(e))
+    .map((e) => {
+      const v = valueAtStake(e)!;
+      const share: number | null = e.usable?.level === "native" ? 1 : e.usable?.level === "opt-in" ? null : 0;
+      return { e, v, share };
+    })
+    .sort((a, b) => b.v - a.v);
+  const secTotal = secured.reduce((a, x) => a + x.v, 0);
+  const secLow = secured.reduce((a, x) => a + (x.share ?? 0) * x.v, 0);
+  const secHigh = secured.reduce((a, x) => a + (x.share ?? 1) * x.v, 0);
+  const pctFmt = (n: number) => (n === 0 ? "0%" : n < 0.001 ? "<0.1%" : `${(n * 100).toFixed(1)}%`);
+  const optIn = secured.filter((x) => x.share === null);
   const STANCE = ["", "Act now", "Urgent", "Measured", "Calm", "Skeptical of the alarm"];
 
   const rows: Row[] = entities.map((e) => {
@@ -124,6 +139,37 @@ export default function Home() {
             </div>
           </div>
         </section>
+
+        <Section id="secured" title="Value under a post-quantum signature"
+          lede={<>Supporting a post-quantum signature is not the same as using one. This counts how much of each chain&rsquo;s value actually sits under one today.</>}>
+          <div className="grid gap-12 md:grid-cols-[minmax(0,2fr)_minmax(0,3fr)] [&>*]:min-w-0">
+            <div>
+              <p className="data text-[13px] text-ink-2">Share of {fmtUsd(secTotal)} across {secured.length} chains</p>
+              <p className="mt-1 text-[56px] leading-none font-medium tracking-[-0.03em]">{secHigh / secTotal < 0.01 ? `<${Math.ceil((secHigh / secTotal) * 1000) / 10}%` : pctFmt(secHigh / secTotal)}</p>
+              <p className="measure mt-4 text-[16px]">
+                At least {fmtUsd(secLow)} (QRL, post-quantum since launch) and at most {fmtUsd(secHigh)}, if every coin on {optIn.map((x) => x.e.name).join(", ").replace(/, ([^,]*)$/, " and $1")} had moved to its opt-in post-quantum account. None of the three publishes how many have.
+              </p>
+              <p className="measure mt-4 text-[16px] text-ink-2">
+                The other {fmtUsd(secTotal - secHigh)} has no post-quantum signature it can use on mainnet. Stages count the feature; this counts the coins.
+              </p>
+            </div>
+            <ul className="data border-t border-ink-3 text-[14px]">
+              {secured.map(({ e, v, share }) => (
+                <li key={e.slug} className="grid grid-cols-[minmax(0,1fr)_64px_92px] items-center gap-3 border-b border-rule py-2 md:grid-cols-[130px_72px_1fr_150px]">
+                  <Link href={`/e/${e.slug}`} className="truncate font-semibold no-underline hover:underline">{e.name}</Link>
+                  <span className="text-right text-ink-2">{fmtUsd(v)}</span>
+                  <span className="relative hidden h-3 overflow-hidden rounded-[2px] bg-panel md:block" aria-hidden>
+                    {share === 1 && <span className="absolute inset-0" style={{ background: "var(--s5)" }} />}
+                    {share === null && <span className="absolute inset-0 opacity-50" style={{ background: "repeating-linear-gradient(135deg, var(--ink-3) 0 3px, transparent 3px 7px)" }} />}
+                  </span>
+                  <span className={`text-right text-[12.5px] ${share === 0 ? "text-ink-3" : "text-ink"}`}>
+                    {share === 1 ? "All of it" : share === null ? <>Opt-in, no count<Cite ids={e.usable!.sources} /></> : "None"}
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </Section>
 
         <Section id="race" title="The race, 2010 to 2039"
           lede={<>Filled dots happened; open dots are targets.</>}>
