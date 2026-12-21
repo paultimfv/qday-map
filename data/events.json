@@ -426,12 +426,12 @@
   "short": "Bitcoin proposals due"
  },
  {
-  "date": "2027-03-31",
-  "title": "Solana post-quantum asset security on mainnet",
+  "date": "2027-02",
+  "title": "Solana post-quantum on mainnet, consensus included (target)",
   "entity": "solana",
   "lane": "crypto",
   "sources": [
-   "solana-pq"
+   "solana-feb"
   ],
   "future": true,
   "key": true,
@@ -439,16 +439,15 @@
  },
  {
   "date": "2027-12-31",
-  "title": "Solana and NEAR post-quantum consensus targets",
-  "entity": null,
+  "title": "NEAR post-quantum consensus target",
+  "entity": "near",
   "lane": "crypto",
   "sources": [
-   "solana-pq",
    "near-roadmap"
   ],
   "future": true,
   "key": true,
-  "short": "SOL, NEAR PQ consensus"
+  "short": "NEAR PQ consensus"
  },
  {
   "date": "2027-03-31",
@@ -764,6 +763,37 @@
   "sources": [
    "stellar-pq",
    "cap-87"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "SIMD-0772 proposes ML-DSA-44 consensus keys for Solana",
+  "entity": "solana",
+  "lane": "crypto",
+  "sources": [
+   "simd-772"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-16",
+  "title": "Cardano post-quantum migration roadmap filed as a CIP",
+  "entity": "cardano",
+  "lane": "crypto",
+  "sources": [
+   "cip-1371"
+  ],
+  "key": false
+ },
+ {
+  "date": "2026-12-17",
+  "title": "Bittensor block production switches to ML-DSA-44 signatures",
+  "short": "Bittensor live",
+  "entity": "bittensor",
+  "lane": "crypto",
+  "sources": [
+   "tao-pq"
   ],
   "key": false
  }

@@ -196,7 +196,7 @@
   "category": "L1",
   "website": "https://solana.com",
   "stage": 4,
-  "stageNote": "Post-quantum signatures running on a private test cluster since October 2026. No merged SIMD or feature gate yet.",
+  "stageNote": "Anza ran a private 8-validator cluster with every signature post-quantum on Dec 1 (Falcon-512 transactions, hash-based Ax votes). SIMD-0772, ML-DSA-44 consensus keys, opened Dec 16. Solana has since pulled its mainnet target forward to February 2027, consensus included. Nothing post-quantum is active on mainnet yet.",
   "schemes": [
    "Ed25519",
    "BLS12-381 (Alpenglow votes)"
@@ -215,24 +215,27 @@
   ],
   "targets": [
    {
-    "label": "Post-quantum asset security on mainnet",
-    "date": "2027-03-31",
+    "label": "Post-quantum on mainnet, consensus included",
+    "date": "2027-02",
     "sources": [
-     "solana-pq",
-     "anza-pq"
+     "solana-feb"
     ]
    },
    {
-    "label": "Post-quantum consensus on mainnet",
-    "date": "2027-12",
+    "label": "Earlier target: asset security on mainnet",
+    "date": "2027-03-31",
     "sources": [
+     "anza-pq",
      "solana-pq"
     ]
    }
   ],
   "sources": [
-   "solana-pq",
+   "solana-feb",
    "anza-pq",
+   "simd-772",
+   "simd-742",
+   "solana-pq",
    "pantera"
   ],
   "keyExposure": {
@@ -247,6 +250,14 @@
    "note": "Key and address are the same thing. Backup post-quantum keys that keep the address are planned, not live.",
    "sources": [
     "solana-pq"
+   ]
+  },
+  "usable": {
+   "level": "none",
+   "note": "No post-quantum signature is active on mainnet. Transactions can already be 4,096 bytes on mainnet, and SIMD-0742 (8,192 bytes) is merged, making room for the larger signatures.",
+   "sources": [
+    "anza-pq",
+    "simd-742"
    ]
   }
  },
@@ -490,22 +501,29 @@
   "coingecko": "cardano",
   "category": "L1",
   "website": "https://cardano.org",
-  "stage": 2,
-  "stageNote": "Research program (Cardano Vision 2026). No scheme or date chosen.",
+  "stage": 3,
+  "stageNote": "Post-quantum CIPs filed: ML-DSA and SLH-DSA Plutus builtins (CIP-0206, accepted Dec 8, needs a hard fork), ML-DSA-44 keys for block production, and a four-phase migration roadmap (Dec 16). No activation dates set.",
   "schemes": [
    "Ed25519",
    "VRF",
    "KES"
   ],
   "exposure": "TBD",
-  "pqApproach": [],
-  "migration": "Undecided",
-  "migrationNote": "",
+  "pqApproach": [
+   "ML-DSA and SLH-DSA verification in Plutus (CIP-0206)",
+   "ML-DSA-44 KES for consensus",
+   "Four-phase credential migration"
+  ],
+  "migration": "Proposed",
+  "migrationNote": "Add post-quantum support, migrate credentials, stop new classical credentials, then require post-quantum authorization.",
   "difficulty": "Hard",
   "difficultyNote": "On-chain governance vote and hard fork.",
   "people": [],
   "targets": [],
   "sources": [
+   "cip-1371",
+   "cip-1300",
+   "cip-1341",
    "iog-vision"
   ]
  },
@@ -1511,6 +1529,44 @@
    "note": "Only Soroban smart-contract accounts; ordinary accounts can't use it yet.",
    "sources": [
     "stellar-pq"
+   ]
+  }
+ },
+ {
+  "slug": "bittensor",
+  "name": "Bittensor",
+  "ticker": "TAO",
+  "coingecko": "bittensor",
+  "category": "L1",
+  "website": "https://bittensor.com",
+  "stage": 5,
+  "stageNote": "Block production and finality signed with ML-DSA-44 on mainnet since Dec 17. Wallets stay classical by default; governance can switch on a brake that pauses classical-key transfers and staking.",
+  "schemes": [
+   "sr25519",
+   "ed25519"
+  ],
+  "exposure": "TBD",
+  "pqApproach": [
+   "ML-DSA-44 block production keys",
+   "Opt-in ML-DSA, SLH-DSA and Falcon wallets",
+   "Governance brake on classical keys",
+   "Zero-knowledge in-place migration"
+  ],
+  "migration": "Opt-in",
+  "migrationNote": "Exchanges and custodians can move to a post-quantum wallet now; most holders are told to wait for an in-place migration that keeps the address.",
+  "difficulty": "Moderate",
+  "difficultyNote": "Runtime upgrades through on-chain governance.",
+  "people": [],
+  "targets": [],
+  "sources": [
+   "tao-pq",
+   "subtensor-3505"
+  ],
+  "usable": {
+   "level": "opt-in",
+   "note": "btcli can move a wallet to an ML-DSA-44 key today at a normal fee; the guide tells most holders to wait.",
+   "sources": [
+    "tao-pq"
    ]
   }
  }

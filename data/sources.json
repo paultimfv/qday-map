@@ -1174,5 +1174,75 @@
   "published": "2026-12-20",
   "kind": "primary",
   "check": "first joint consensus and execution devnet for Hegot"
+ },
+ {
+  "id": "solana-feb",
+  "url": "https://solana.com/news/solana-accelerates-post-quantum-roadmap-to-february-including-consensus",
+  "title": "Solana accelerates post-quantum to February, including consensus",
+  "publisher": "Solana",
+  "published": "2026-12",
+  "kind": "primary"
+ },
+ {
+  "id": "simd-772",
+  "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/772",
+  "title": "SIMD-0772: Post Quantum Consensus Safety",
+  "publisher": "Solana Improvement Documents",
+  "published": "2026-12-16",
+  "kind": "primary",
+  "check": "Post Quantum Consensus Safety"
+ },
+ {
+  "id": "simd-742",
+  "url": "https://github.com/solana-foundation/solana-improvement-documents/pull/742",
+  "title": "SIMD-0742: Increase TxV1 size limit to 8192 bytes",
+  "publisher": "Solana Improvement Documents",
+  "published": "2026-11-30",
+  "kind": "primary",
+  "check": "Increase TxV1 Size Limit to 8192 Bytes"
+ },
+ {
+  "id": "tao-pq",
+  "url": "https://bittensor.com/docs/guides/post-quantum",
+  "title": "Post-quantum Bittensor",
+  "publisher": "Bittensor",
+  "published": "2026-12-18",
+  "kind": "primary",
+  "check": "signed them with ML-DSA-44 keys"
+ },
+ {
+  "id": "subtensor-3505",
+  "url": "https://github.com/RaoFoundation/subtensor/pull/3505",
+  "title": "docs: add post-quantum Bittensor guide",
+  "publisher": "Subtensor",
+  "published": "2026-12-18",
+  "kind": "primary",
+  "check": "add post-quantum Bittensor guide"
+ },
+ {
+  "id": "cip-1371",
+  "url": "https://github.com/cardano-foundation/CIPs/pull/1371",
+  "title": "CIP: Post-quantum technical migration roadmap",
+  "publisher": "Cardano CIPs",
+  "published": "2026-12-16",
+  "kind": "primary",
+  "check": "activation dates remain open"
+ },
+ {
+  "id": "cip-1300",
+  "url": "https://github.com/cardano-foundation/CIPs/pull/1300",
+  "title": "CIP-0206: ML-DSA and SLH-DSA signature verification builtins",
+  "publisher": "Cardano CIPs",
+  "published": "2026-12-08",
+  "kind": "primary",
+  "check": "ML-DSA and SLH-DSA Signature Verification Builtins"
+ },
+ {
+  "id": "cip-1341",
+  "url": "https://github.com/cardano-foundation/CIPs/pull/1341",
+  "title": "CIP: ML-DSA-44 KES leaf for post-quantum consensus",
+  "publisher": "Cardano CIPs",
+  "published": "2026-11-28",
+  "kind": "primary"
  }
 ]

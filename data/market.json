@@ -1,157 +1,163 @@
 {
- "asOf": "2026-12-21T16:12:08.210Z",
- "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph,canton-network,stellar",
+ "asOf": "2026-12-21T18:04:49.813Z",
+ "source": "https://api.coingecko.com/api/v3/coins/markets?vs_currency=usd&ids=bitcoin,ethereum,solana,zcash,near,algorand,sui,ripple,cardano,quantum-resistant-ledger,the-open-network,binancecoin,polygon-ecosystem-token,starknet,blockstack,usd-coin,tether,tron,dogecoin,avalanche-2,aptos,hyperliquid,hedera-hashgraph,canton-network,stellar,bittensor",
  "chartSource": "https://api.coingecko.com/api/v3/coins/bitcoin/market_chart?vs_currency=usd&days=60&interval=daily",
  "market": {
   "bitcoin": {
-   "price": 45161,
-   "marketCap": 908829488564,
+   "price": 44862,
+   "marketCap": 902613464697,
    "supply": 20124390.625,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "ethereum": {
-   "price": 1478.79,
-   "marketCap": 180890596346,
+   "price": 1479.78,
+   "marketCap": 180980352977,
    "supply": 122323306.66246583,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "solana": {
-   "price": 57.73,
-   "marketCap": 34404538675,
-   "supply": 595913047.5984366,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 57.21,
+   "marketCap": 34089655859,
+   "supply": 595968441.6644073,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "zcash": {
-   "price": 626.94,
-   "marketCap": 10721121719,
+   "price": 622.16,
+   "marketCap": 10640449050,
    "supply": 17100746.61913058,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "near": {
-   "price": 2.22,
-   "marketCap": 2917028245,
-   "supply": 1314962978,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 2.2,
+   "marketCap": 2893800600,
+   "supply": 1314962943,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "algorand": {
-   "price": 0.098998,
-   "marketCap": 899715230,
+   "price": 0.098633,
+   "marketCap": 896426419,
    "supply": 9088213230.854792,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "sui": {
-   "price": 0.567035,
-   "marketCap": 2358661581,
+   "price": 0.561223,
+   "marketCap": 2333421292,
    "supply": 4159640598.620363,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "xrp-ledger": {
-   "price": 0.750308,
-   "marketCap": 47829563235,
+   "price": 0.750189,
+   "marketCap": 47815128914,
    "supply": 63746614746,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "cardano": {
-   "price": 0.126215,
-   "marketCap": 4747607846,
+   "price": 0.125623,
+   "marketCap": 4725578934,
    "supply": 37615356118.87611,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "qrl": {
-   "price": 1.47,
-   "marketCap": 115360915,
+   "price": 1.49,
+   "marketCap": 116528208,
    "supply": 78392960,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "ton": {
-   "price": 0.726915,
-   "marketCap": 2128131437,
-   "supply": 2927622619.823585,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.720628,
+   "marketCap": 2107710256,
+   "supply": 2927655967.8697724,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "bnb-chain": {
-   "price": 440.41,
-   "marketCap": 57917732944,
-   "supply": 131508125.15,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 438.58,
+   "marketCap": 57666737179,
+   "supply": 131508118.09,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "polygon": {
-   "price": 0.056187,
-   "marketCap": 599581659,
+   "price": 0.05584,
+   "marketCap": 595870141,
    "supply": 10671221055.730177,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "starknet": {
-   "price": 0.04892329,
-   "marketCap": 395089975,
+   "price": 0.04882387,
+   "marketCap": 394315085,
    "supply": 8075703021.017502,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "stacks": {
-   "price": 0.183493,
-   "marketCap": 347153620,
-   "supply": 1891918677.552949,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.184151,
+   "marketCap": 348287182,
+   "supply": 1891935797.552949,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "circle": {
-   "price": 0.999656,
-   "marketCap": 69315240231,
-   "supply": 69339103352.50058,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.99966,
+   "marketCap": 69382605542,
+   "supply": 69405397371.54852,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "tether": {
-   "price": 0.999255,
-   "marketCap": 170045882027,
+   "price": 0.999281,
+   "marketCap": 170050844232,
    "supply": 170172599805.6879,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "tron": {
-   "price": 0.279928,
-   "marketCap": 26621108836,
-   "supply": 95099885881.15805,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.279631,
+   "marketCap": 26593710125,
+   "supply": 95099906273.00415,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "dogecoin": {
-   "price": 0.04780815,
-   "marketCap": 7515660540,
+   "price": 0.04775654,
+   "marketCap": 7506253045,
    "supply": 157204572858.98807,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "avalanche": {
-   "price": 5.76,
-   "marketCap": 2573932844,
-   "supply": 447038667.509088,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 5.74,
+   "marketCap": 2564549517,
+   "supply": 447043698.0713214,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "aptos": {
-   "price": 0.345044,
-   "marketCap": 308910500,
-   "supply": 895279393.4118676,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.344972,
+   "marketCap": 308803324,
+   "supply": 895279028.2858815,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "hyperliquid": {
-   "price": 66.36,
-   "marketCap": 15613905274,
-   "supply": 235276679.0467,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 65.16,
+   "marketCap": 15330472077,
+   "supply": 235273687.58670008,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "hedera": {
-   "price": 0.04499155,
-   "marketCap": 1995343682,
-   "supply": 44349296595.50809,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.04469185,
+   "marketCap": 1981468334,
+   "supply": 44349296678.407776,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "canton": {
-   "price": 0.07664,
-   "marketCap": 3085413666,
-   "supply": 40258358928.02418,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.076202,
+   "marketCap": 3066869449,
+   "supply": 40258871091.131805,
+   "asOf": "2026-12-21T18:03:58.000Z"
   },
   "stellar": {
-   "price": 0.111372,
-   "marketCap": 3969788945,
-   "supply": 35644469217.313255,
-   "asOf": "2026-12-21T16:11:45.000Z"
+   "price": 0.111458,
+   "marketCap": 3970886821,
+   "supply": 35644468974.31689,
+   "asOf": "2026-12-21T18:03:58.000Z"
+  },
+  "bittensor": {
+   "price": 165.62,
+   "marketCap": 1943468238,
+   "supply": 11733079.376417076,
+   "asOf": "2026-12-21T18:03:58.000Z"
   }
  },
  "btcSeries": [
@@ -397,7 +403,7 @@
   },
   {
    "t": "2026-12-21",
-   "v": 45163.576255838765
+   "v": 44868.719861312304
   }
  ]
 }
