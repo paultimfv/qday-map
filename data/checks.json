@@ -31,16 +31,9 @@
   "note": "X posts need a browser; checked by hand"
  },
  "nsa-release": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Frontier SI"
- },
- "valsorda": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "P-384"
+  "status": "unreachable",
+  "http": 403,
+  "checked": "2026-12-21"
  },
  "anthropic-joint": {
   "status": "ok",
@@ -48,11 +41,11 @@
   "checked": "2026-12-21",
   "phrase": "lattice cryptography"
  },
- "bsc-galaxy": {
+ "valsorda": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "Consortium"
+  "phrase": "P-384"
  },
  "presidio": {
   "status": "ok",
@@ -60,11 +53,16 @@
   "checked": "2026-12-21",
   "phrase": "quantum"
  },
- "glassnode": {
+ "risq-btc": {
+  "status": "reachable",
+  "http": 200,
+  "checked": "2026-12-21"
+ },
+ "bip361": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "4.12M"
+  "phrase": "Legacy Signature Sunset"
  },
  "garg": {
   "status": "social",
@@ -81,19 +79,19 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "bip361": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Legacy Signature Sunset"
- },
  "bip360": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "360"
  },
- "risq-btc": {
+ "glassnode": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "4.12M"
+ },
+ "forklog-glassnode": {
   "status": "reachable",
   "http": 200,
   "checked": "2026-12-21"
@@ -104,11 +102,11 @@
   "checked": "2026-12-21",
   "phrase": "2028"
  },
- "pq-eth": {
+ "risq-method": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "quantum"
+  "phrase": "risq"
  },
  "drake": {
   "status": "social",
@@ -120,22 +118,28 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
+ "solana-pq": {
+  "status": "unreachable",
+  "http": 429,
+  "checked": "2026-12-21"
+ },
+ "pq-eth": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "quantum"
+ },
+ "eip8530": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "XMSS"
+ },
  "eip8141": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "post-quantum"
- },
- "forklog-glassnode": {
-  "status": "reachable",
-  "http": 200,
-  "checked": "2026-12-21"
- },
- "risq-method": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "risq"
  },
  "anza-pq": {
   "status": "ok",
@@ -143,16 +147,22 @@
   "checked": "2026-12-21",
   "phrase": "Falcon"
  },
+ "bsc-galaxy": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "Consortium"
+ },
  "satoshi-2010": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "stronger signature algorithm"
  },
- "solana-pq": {
-  "status": "unreachable",
-  "http": 429,
-  "checked": "2026-12-21"
+ "starknet-l1": {
+  "status": "social",
+  "checked": null,
+  "note": "X posts need a browser; checked by hand"
  },
  "zcash-nu63": {
   "status": "ok",
@@ -160,22 +170,11 @@
   "checked": "2026-12-21",
   "phrase": "Ironwood"
  },
- "starknet-l1": {
-  "status": "social",
-  "checked": null,
-  "note": "X posts need a browser; checked by hand"
- },
- "zip2005": {
-  "status": "ok",
+ "starknet-qcr": {
+  "status": "phrase-missing",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "Quantum Recoverability"
- },
- "zcash-bonsai": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Bonsai"
+  "phrase": "full post-quantum security in 2027"
  },
  "arc": {
   "status": "social",
@@ -187,39 +186,28 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "eip8530": {
+ "zip2005": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "XMSS"
+  "phrase": "Quantum Recoverability"
  },
  "muneeb": {
   "status": "social",
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "near-roadmap": {
+ "zcash-bonsai": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "ML-DSA"
+  "phrase": "Bonsai"
  },
- "starknet-qcr": {
+ "zcash-amber": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "full post-quantum security in 2027"
- },
- "circle-roadmap": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "quantum gap"
- },
- "coindesk-xrp": {
-  "status": "manual",
-  "checked": "2026-12-04",
-  "note": "moved its target ... from 2028 to 2027"
+  "phrase": "Amber"
  },
  "polygon": {
   "status": "ok",
@@ -227,11 +215,22 @@
   "checked": "2026-12-21",
   "phrase": "ML-DSA-65"
  },
- "ripple-pq": {
+ "coindesk-xrp": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "moved its target ... from 2028 to 2027"
+ },
+ "circle-roadmap": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "2028"
+  "phrase": "quantum gap"
+ },
+ "near-roadmap": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "ML-DSA"
  },
  "cosmos-pq": {
   "status": "ok",
@@ -249,35 +248,11 @@
   "checked": "2026-12-04",
   "note": "BNB Chain aims to begin testnet deployment in January"
  },
- "iog-vision": {
+ "ripple-pq": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "quantum"
- },
- "lopp-game": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "quantum"
- },
- "algorand-v5": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Falcon"
- },
- "roetteler2017": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "9n"
- },
- "zcash-amber": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Amber"
+  "phrase": "2028"
  },
  "sui-pq": {
   "status": "ok",
@@ -285,22 +260,23 @@
   "checked": "2026-12-21",
   "phrase": "ML-DSA"
  },
- "litinski2023": {
+ "algorand-v5": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "50 million Toffoli"
+  "phrase": "Falcon"
  },
- "gidney2019": {
+ "iog-vision": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "20 million noisy qubits"
+  "phrase": "quantum"
  },
- "qday-prize": {
-  "status": "manual",
-  "checked": "2026-12-04",
-  "note": "broke a 15-bit elliptic curve key on publicly accessible quantum hardware"
+ "roetteler2017": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "9n"
  },
  "webber2022": {
   "status": "ok",
@@ -308,16 +284,22 @@
   "checked": "2026-12-21",
   "phrase": "13"
  },
- "qrl-weekly": {
+ "gidney2019": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "ETA"
+  "phrase": "20 million noisy qubits"
  },
- "google-2029": {
+ "litinski2023": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "50 million Toffoli"
+ },
+ "qday-prize": {
   "status": "manual",
   "checked": "2026-12-04",
-  "note": "a 2029 target for migration to post-quantum cryptography"
+  "note": "broke a 15-bit elliptic curve key on publicly accessible quantum hardware"
  },
  "gidney2025": {
   "status": "ok",
@@ -325,28 +307,34 @@
   "checked": "2026-12-21",
   "phrase": "less than a million noisy qubits"
  },
+ "google-rd": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "1,200"
+ },
+ "google-2029": {
+  "status": "manual",
+  "checked": "2026-12-04",
+  "note": "a 2029 target for migration to post-quantum cryptography"
+ },
  "ionq-ecdlp": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "elliptic"
  },
- "babbush-prx": {
-  "status": "unreachable",
-  "http": 403,
-  "checked": "2026-12-21"
+ "qrl-weekly": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "ETA"
  },
  "p11-worstcase": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "Moderate"
- },
- "google-willow": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Willow"
  },
  "quantinuum-roadmap": {
   "status": "ok",
@@ -360,16 +348,29 @@
   "checked": "2026-12-21",
   "phrase": "99.9995"
  },
- "ibm-uchicago": {
+ "google-willow": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "Willow"
+ },
+ "ionq-roadmap": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "logical"
  },
- "risq-eth": {
-  "status": "reachable",
+ "anthropic-lattice": {
+  "status": "ok",
   "http": 200,
-  "checked": "2026-12-21"
+  "checked": "2026-12-21",
+  "phrase": "does not impact the practical security"
+ },
+ "nist-fips": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "FIPS 203"
  },
  "fips204": {
   "status": "manual",
@@ -381,19 +382,13 @@
   "checked": "2026-12-04",
   "note": "FIPS 205 final, published August 13, 2024"
  },
- "anthropic-lattice": {
+ "lopp-game": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "does not impact the practical security"
+  "phrase": "quantum"
  },
- "ibm-roadmap": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Starling"
- },
- "ionq-roadmap": {
+ "ibm-uchicago": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
@@ -404,6 +399,12 @@
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "8–12 years away"
+ },
+ "gri-2025": {
+  "status": "phrase-missing",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "28-49%"
  },
  "joyce": {
   "status": "social",
@@ -425,22 +426,28 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "gri-2025": {
+ "ibm-roadmap": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "28-49%"
+  "phrase": "Starling"
  },
  "watcherguru-ft": {
   "status": "social",
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "nist-fips": {
+ "nist-ir8547": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "FIPS 203"
+  "phrase": "8547"
+ },
+ "falcon-spec": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "666"
  },
  "us-deadlines": {
   "status": "ok",
@@ -448,17 +455,11 @@
   "checked": "2026-12-21",
   "phrase": "December 31, 2031"
  },
- "google-rd": {
+ "ncsc-timelines": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "1,200"
- },
- "falcon-spec": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "666"
+  "phrase": "By 2031"
  },
  "schroeder": {
   "status": "ok",
@@ -471,23 +472,29 @@
   "checked": "2026-12-06",
   "note": "IR site blocks the checker; ML-DSA wording confirmed by fetch"
  },
- "nist-ir8547": {
+ "rfc8032": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "8547"
- },
- "ncsc-timelines": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "By 2031"
+  "phrase": "64 octets"
  },
  "bip340": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "64-byte"
+ },
+ "bitgo-tools": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "Fix Exposed Addresses"
+ },
+ "fireblocks-pqb": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "Slipstream"
  },
  "fireblocks-bunker": {
   "status": "ok",
@@ -500,12 +507,6 @@
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "DER"
- },
- "fireblocks-pqb": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Slipstream"
  },
  "binance-cn": {
   "status": "social",
@@ -522,11 +523,10 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "ledger-pq": {
-  "status": "ok",
+ "babbush-prx": {
+  "status": "reachable",
   "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "ML-DSA"
+  "checked": "2026-12-21"
  },
  "tron-nile": {
   "status": "live",
@@ -542,11 +542,11 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "trezor-faq": {
+ "anchorage-pq": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "ML-DSA-44"
+  "phrase": "Post-Quantum Turnstile"
  },
  "aptos-cb": {
   "status": "live",
@@ -567,16 +567,25 @@
   "checked": null,
   "note": "X posts need a browser; checked by hand"
  },
- "anchorage-pq": {
+ "ledger-pq": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "Post-Quantum Turnstile"
+  "phrase": "ML-DSA"
  },
  "avax-egs": {
   "status": "social",
   "checked": null,
   "note": "X posts need a browser; checked by hand"
+ },
+ "risq-eth": {
+  "status": "reachable",
+  "http": 200,
+  "checked": "2026-12-21"
+ },
+ "coingecko": {
+  "status": "live",
+  "checked": "2026-12-21"
  },
  "trezor-qr": {
   "status": "ok",
@@ -584,21 +593,11 @@
   "checked": "2026-12-21",
   "phrase": "does not protect your assets"
  },
- "coingecko": {
-  "status": "live",
-  "checked": "2026-12-21"
- },
- "bitgo-tools": {
+ "trezor-faq": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "Fix Exposed Addresses"
- },
- "rfc8032": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "64 octets"
+  "phrase": "ML-DSA-44"
  },
  "hedera-gf": {
   "status": "ok",
@@ -606,23 +605,17 @@
   "checked": "2026-12-21",
   "phrase": "FN-DSA"
  },
- "blockstream-hw": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "signature generation"
- },
- "aptos-aip": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "SLH-DSA"
- },
  "bip341": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "Taproot"
+ },
+ "bip347": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "OP_CAT"
  },
  "bip141": {
   "status": "ok",
@@ -630,17 +623,17 @@
   "checked": "2026-12-21",
   "phrase": "HASH160"
  },
- "pqb-repo": {
+ "aptos-aip": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "unaudited research code"
+  "phrase": "SLH-DSA"
  },
- "bip347": {
+ "bnb-report": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "OP_CAT"
+  "phrase": "ML-DSA-44"
  },
  "colliderscript": {
   "status": "ok",
@@ -654,11 +647,11 @@
   "checked": "2026-12-21",
   "phrase": "the EF is in war mode"
  },
- "bnb-report": {
+ "hbs-bitcoin": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "ML-DSA-44"
+  "phrase": "post-quantum alternative for Bitcoin"
  },
  "ef-bn254": {
   "status": "ok",
@@ -666,17 +659,23 @@
   "checked": "2026-12-21",
   "phrase": "BN254 should now be treated as insecure"
  },
- "hbs-bitcoin": {
+ "pqb-repo": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "post-quantum alternative for Bitcoin"
+  "phrase": "unaudited research code"
  },
  "sui-mainnet": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "are now live on Sui Mainnet"
+ },
+ "bips-pr2398": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "depends on BIP 360"
  },
  "qsb-repo": {
   "status": "ok",
@@ -694,52 +693,29 @@
   "checked": "2026-12-21",
   "phrase": "disabled by default"
  },
- "canton-pr": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "Fast-Tracks Its First Post-Quantum Upgrade"
- },
- "bips-pr2398": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "depends on BIP 360"
- },
  "bips-pr2395": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "Extends BIP 360"
  },
- "stellar-pq": {
+ "canton-pr": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
-  "phrase": "Stage 1, live on Mainnet"
- },
- "btc-design": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "SHRINCS as a cornerstone"
- },
- "pq-plan": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "first joint consensus and execution devnet for Hegot"
- },
- "solana-feb": {
-  "status": "unreachable",
-  "http": 429,
-  "checked": "2026-12-21"
+  "phrase": "Fast-Tracks Its First Post-Quantum Upgrade"
  },
  "ba-letter": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "signed by 83 organizations"
+ },
+ "btc-design": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "SHRINCS as a cornerstone"
  },
  "aptos-gov": {
   "status": "reachable",
@@ -751,11 +727,34 @@
   "http": 200,
   "checked": "2026-12-21"
  },
+ "solana-feb": {
+  "status": "unreachable",
+  "http": 429,
+  "checked": "2026-12-21"
+ },
+ "pq-plan": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "first joint consensus and execution devnet for Hegot"
+ },
+ "stellar-pq": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "Stage 1, live on Mainnet"
+ },
  "tao-pq": {
   "status": "ok",
   "http": 200,
   "checked": "2026-12-21",
   "phrase": "signed them with ML-DSA-44 keys"
+ },
+ "blockstream-hw": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "signature generation"
  },
  "canton-fdn": {
   "status": "ok",
@@ -787,12 +786,6 @@
   "checked": "2026-12-21",
   "phrase": "Post Quantum Consensus Safety"
  },
- "cip-1371": {
-  "status": "ok",
-  "http": 200,
-  "checked": "2026-12-21",
-  "phrase": "activation dates remain open"
- },
  "cip-1300": {
   "status": "ok",
   "http": 200,
@@ -803,5 +796,11 @@
   "status": "reachable",
   "http": 200,
   "checked": "2026-12-21"
+ },
+ "cip-1371": {
+  "status": "ok",
+  "http": 200,
+  "checked": "2026-12-21",
+  "phrase": "activation dates remain open"
  }
 }
